@@ -8,7 +8,7 @@
     size: A4;
     margin: 18mm 17mm 18mm 17mm;
     @top-left {
-      content: "ICET 3.0 · PREPRINT v2.5 · COMPUTATIONAL & THEORETICAL PREPRINT";
+      content: "ICET 3.0 · PREPRINT v2.5.1 · DOI: 10.5281/zenodo.25647143";
       font-family: "Noto Sans SC", "Microsoft YaHei", sans-serif;
       font-size: 6.8pt; font-weight: 600; color: #64748B; letter-spacing: 0.35pt;
       border-bottom: 0.5pt solid #CBD5E1; padding-bottom: 2.5pt;
@@ -20,7 +20,7 @@
       border-bottom: 0.5pt solid #CBD5E1; padding-bottom: 2.5pt;
     }
     @bottom-left {
-      content: "Li Sheng (Shenzhen, China) · ICET 3.0 Preprint v2.5 · CC BY 4.0";
+      content: "Li Sheng (Shenzhen, China) · ICET 3.0 Preprint v2.5.1 · CC BY 4.0";
       font-family: "Georgia", "Noto Sans SC", serif;
       font-size: 6.9pt; color: #64748B;
     }
@@ -163,15 +163,15 @@
   .cope-box p:last-child { margin-bottom: 0; }
 
   .ref-list {
-    list-style: none; padding-left: 0; margin: 1.5pt 0 0 0;
-    font-size: 6.4pt; line-height: 1.25; color: #1E293B;
-    column-count: 2; column-gap: 10pt;
+    list-style: none; padding-left: 0; margin: 1pt 0 0 0;
+    font-size: 6.05pt; line-height: 1.19; color: #1E293B;
+    column-count: 2; column-gap: 9.5pt;
   }
   .ref-list li {
-    margin-bottom: 1.2pt; padding-left: 16pt; text-indent: -16pt;
+    margin-bottom: 0.85pt; padding-left: 15.5pt; text-indent: -15.5pt;
     text-align: left; break-inside: avoid; overflow-wrap: anywhere;
   }
-  .ref-id { display: inline-block; width: 14.5pt; font-weight: 700; color: #153452; text-indent: 0; }
+  .ref-id { display: inline-block; width: 14pt; font-weight: 700; color: #153452; text-indent: 0; }
   code { font-family: "Consolas", "Courier New", monospace; font-size: 7.4pt; background: #F1F5F9; padding: 0.3pt 2pt; border-radius: 2pt; }
 </style>
 </head>
@@ -179,15 +179,15 @@
 
 <!-- ==================== 第 1 页：标题与精简摘要 ==================== -->
 <div class="paper-header">
-  <div class="paper-kicker">Preprint Manuscript (v2.5) · 理论与计算神经科学公开预印本</div>
+  <div class="paper-kicker">Preprint Manuscript (v2.5.1) · 理论与计算神经科学公开预印本 · Zenodo DOI: 10.5281/zenodo.25647143</div>
   <div class="paper-title-zh">输入冲突下的双模块耦合辨识与闭环接管：信息因果涌现理论（ICET）的计算模型与体验报告预测</div>
   <div class="paper-title-en">Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET)</div>
   <div class="author-bar">
     <div><span class="author-name">李晟（Sheng Li）</span> &nbsp;<span style="color:#475569;">独立研究者，中国深圳（Independent Researcher, Shenzhen, China）</span></div>
-    <div>2026 年 12 月 25 日</div>
+    <div>2026 年 12 月 26 日</div>
   </div>
   <div class="open-data-bar">
-    <strong>可复现代码与许可说明：</strong>开源代码（MIT 许可）、正文与数据（CC BY 4.0）随 <code>ICET_v2.5_Release_LiSheng</code> 完整发布（主种子 <code>20261215</code>，含 12 项回归单测与 SHA-256 校验清单）。本文 Stage 1 计算结果检验软件模型中的同步、耦合辨识与闭环跟踪，不构成对主观体验或物理湿件的实证验证。
+    <strong>可复现代码、永久存档与许可说明：</strong>开源代码（MIT 许可）、正文与数据（CC BY 4.0）归档于 GitHub（<a class="ext" href="https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover">598588465/ICET-3.0-Coupling-Identification-Takeover</a>）与 Zenodo（首发 DOI: <a class="ext" href="https://doi.org/10.5281/zenodo.25647143">10.5281/zenodo.25647143</a>；仿真套件主种子 <code>20261215</code>，含 12 项回归单测与 SHA-256 校验清单）。本文 Stage 1 计算结果检验软件模型中的同步、耦合辨识与闭环跟踪，不构成对主观体验或物理湿件的实证验证。
   </div>
 </div>
 
@@ -208,10 +208,10 @@
 <!-- ==================== 第 1 节：学术渊源、文献先例与作者贡献 ==================== -->
 <h1>1. 学术渊源、代表性先例与定位边界</h1>
 
-<p>当两个决策模块在相同外部输入下作出一致选择时，外部观察者如何分辨这种一致来自内部因果交互，还是来自外部输入本就同源？在早期手稿与 ICET 3.0 框架中，李晟将共同输入在限定条件下掩盖内部断联的现象称为<strong>同源锁步（homologous lockstep）</strong>，并将分级输入冲突探针（实验 B）与在线闭环局部接管（实验 D）置于同一研究问题之下。为准确界定学术增量，表 1 列出本次文献检索中识别的代表性先例与术语边界（注：范围性筛选不宣称穷尽全球全部先例）。</p>
+<p>当两个决策模块在相同外部输入下作出一致选择时，外部观察者如何分辨这种一致来自内部因果交互，还是来自外部输入本就同源？在既有裂脑、神经同步、跨半球干预与意识统一研究的基础上，李晟提出信息因果涌现理论（ICET）综合假说，将共同输入在限定条件下掩盖内部断联的现象称为<strong>同源锁步（homologous lockstep）</strong>，聚焦检验如下待验预测：<strong>独立标定的跨侧有效传递强度调节分级输入冲突与连贯体验报告曲线的斜率，并探索该关系能否跨任务预测闭环接管中的延迟容限</strong>。表 1 列出本次文献检索中识别的代表性先例（含同期近邻预印本 Bobadilla-Suarez 2026 <a class="cite" href="#r41">[41]</a>）与术语边界（注：范围性筛选不宣称穷尽全球全部先例）。</p>
 
 <div class="table-wrap">
-  <div class="table-caption">表 1　ICET 各组成主张的代表性公开先例、术语边界与本稿（v2.5）定位</div>
+  <div class="table-caption">表 1　ICET 各组成主张的代表性公开先例、术语边界与本稿（v2.5.1）定位</div>
   <table>
     <thead>
       <tr>
@@ -228,12 +228,12 @@
       </tr>
       <tr>
         <td><strong>T2/T3 裂脑共同驱动、连接阈值与跨侧知觉</strong></td>
-        <td>Sperry (1977) 双侧重复输入致行为难辨 <a class="cite" href="#r8">[8]</a>；Sergent (1986) 冲突下皮层下协调 <a class="cite" href="#r9">[9]</a>；Pinto 等 (2017) 与 de Haan 等 (2020) 裂脑统一性综述 <a class="cite" href="#r10">[10,</a> <a class="cite" href="#r11">11]</a>；Genç 等 (2011) 与 Chiappini 等 (2022) 跨半球通路与双稳态知觉 <a class="cite" href="#r12">[12,</a> <a class="cite" href="#r13">13]</a>；Bekir 等 (2026) 床边行为与 Santander 等 (2025, <em>PNAS</em>) 功能整合阈值及外源同步解释 <a class="cite" href="#r14">[14,</a> <a class="cite" href="#r15">15]</a>。</td>
-        <td>共同输入掩盖断联的定性直觉已有先例；本稿明确限定冲突探针在<strong>稀疏行为采样</strong>下的辨识增益，并提出独立标定传递强度、控制任务表现后预先预测体验报告曲线的交互检验。</td>
+        <td>Sperry (1977) 双侧重复输入致行为难辨 <a class="cite" href="#r8">[8]</a>；Sergent (1986) 冲突下皮层下协调 <a class="cite" href="#r9">[9]</a>；Pinto 等 (2017)、de Haan 等 (2020) 综述 <a class="cite" href="#r10">[10,</a> <a class="cite" href="#r11">11]</a>；Genç 等 (2011)、Chiappini 等 (2022) 跨半球通路与双稳态知觉 <a class="cite" href="#r12">[12,</a> <a class="cite" href="#r13">13]</a>；Acerbi 等 (2018) 线索可靠性与同源推断 <a class="cite" href="#r42">[42]</a>；Kraikivski (2022) 未连接双脑同刺激讨论 <a class="cite" href="#r44">[44]</a>；Bekir 等 (2026)、Santander 等 (2025, <em>PNAS</em>) <a class="cite" href="#r14">[14,</a> <a class="cite" href="#r15">15]</a>；同期 Bobadilla-Suarez (2026) 物理强制一致条件 <span class="m">P</span> 及递归观察竞争模型 <a class="cite" href="#r41">[41]</a>。</td>
+        <td>共同驱动直觉与物理统一必要条件均有先例；与 [41]（聚焦重叠表征的超噪声双向纠错及量化分辨率）互补，本稿限定稀疏采样辨识增益，聚焦独立标定传递强度调节冲突斜率（区分相容多样性与互不相容冲突）。</td>
       </tr>
       <tr>
         <td><strong>B1 同步动力学与驱动差分析</strong></td>
-        <td>Wilson–Cowan (1972)、Wong–Wang (2006) 决策模型 <a class="cite" href="#r16">[16,</a> <a class="cite" href="#r17">17]</a>；Teramae &amp; Tanaka (2004) 共同噪声同步 <a class="cite" href="#r18">[18]</a>；Pecora &amp; Carroll (1998) 主稳定函数 <a class="cite" href="#r19">[19]</a>；Mancilla 等 (2007)、Lowet 等 (2015) 耦合与驱动差 <a class="cite" href="#r20">[20,</a> <a class="cite" href="#r21">21]</a>；Pham 等 (2009) 随机收缩界 <a class="cite" href="#r22">[22]</a>；Bolhasani 等 (2017, <em>Phys. Rev. E</em>) 共同输入到达时差同步 <a class="cite" href="#r23">[23]</a>；R. Lautenbacher 等 (2024) 广义 FitzHugh–Nagumo 同步定理 3 <a class="cite" href="#r24">[24]</a>。</td>
+        <td>Wilson–Cowan (1972)、Wong–Wang (2006) 决策模型 <a class="cite" href="#r16">[16,</a> <a class="cite" href="#r17">17]</a>；Teramae &amp; Tanaka (2004) 共同噪声同步 <a class="cite" href="#r18">[18]</a>；Pecora &amp; Carroll (1998) 主稳定函数 <a class="cite" href="#r19">[19]</a>；Mancilla 等 (2007)、Lowet 等 (2015, 2017) 耦合与驱动差 <a class="cite" href="#r20">[20,</a> <a class="cite" href="#r21">21,</a> <a class="cite" href="#r43">43]</a>；Pham 等 (2009) 随机收缩界 <a class="cite" href="#r22">[22]</a>；Bolhasani 等 (2017, <em>Phys. Rev. E</em>) 到达时差同步 <a class="cite" href="#r23">[23]</a>；R. Lautenbacher 等 (2024) 广义 FitzHugh–Nagumo 同步定理 3 <a class="cite" href="#r24">[24]</a>。</td>
         <td>令 <span class="m">r</span>=<span class="m">D</span>=<span class="m">σ</span>=<span class="m">I</span><sub>0</sub>=0，变量代换 <span class="m">κ</span>=√(<span class="m">cτ</span><sub>m</sub>/<span class="m">τ</span><sub>a</sub>)、<span class="m">s</span>=<span class="m">κt</span>/<span class="m">τ</span><sub>m</sub>、<span class="m">z</span><sub>1</sub>=<span class="m">u</span>、<span class="m">z</span><sub>2</sub>=<span class="m">ca</span>/<span class="m">κ</span> 恢复 [24] 式 (11c)/(17) 定理 3（2<span class="m">B</span>&gt;<span class="m">αβ</span>−1 ⇒ <span class="m">B</span>&gt;0.62）；本稿补上 2 ms 时延与慢适应精确边界、匹配线性对照及稀疏采样 AUC。</td>
       </tr>
       <tr>
@@ -275,7 +275,7 @@
       <tr>
         <td><strong>T3</strong></td>
         <td><strong>稀疏观测下的冲突辨识</strong></td>
-        <td>在限定任务、信噪比与<strong>稀疏行为观测</strong>条件下，给两侧施加分级差异输入有助于提高对内部有效耦合的辨别力；收益随采样密度、耦合间距与动力学模型变化。</td>
+        <td>在限定任务、信噪比与<strong>稀疏行为观测</strong>条件下，给两侧施加针对<strong>同一对象/同一属性的互不相容差异输入</strong>（区别于相容的特征多样性）有助于提高对内部有效耦合的辨别力；收益随采样密度、耦合间距与动力学模型变化。</td>
         <td>零噪声同初史锁步校验与 1,000 对稀疏符号 AUC 检验</td>
       </tr>
       <tr>
@@ -606,7 +606,8 @@
   <div class="eq-tag">(6)</div>
 </div>
 
-<p class="noindent">其中 <span class="m">U</span> 为限定时间窗内报告“单一连贯体验”的概率，<span class="m">b</span> 由独立校准任务中单侧输入引发的跨侧响应标定并报告重测信度（避免循环定义，参考跨半球通路与双稳态知觉个体差异及干预范式 <a class="cite" href="#r12">[12,</a> <a class="cite" href="#r13">13]</a>），<span class="m">d</span> 为随机分级的输入冲突（<span class="m">b</span>, <span class="m">d</span> 均仅在训练集中心化），<span class="m">Z</span> 含刺激与行为协变量。核心方向预期为 <strong><span class="m">θ</span><sub>1</sub> &lt; 0 且 <span class="m">θ</span><sub>3</sub> &gt; 0</strong>。预注册须预先约定：① 分开询问“内容连贯”“互不相容内容同时出现”、信心、动作与正确率（单独设立主体数量题项并检验理解一致性，区分跨视野知觉绑定与主体分裂），并列报告有无行为协变量结果；② 对重复测量设被试随机截距与 <span class="m">d</span> 的随机斜率，按未见被试留出法以平均对数损失改善比较（含 <span class="m">b</span>, <span class="m">d</span> 主效应 vs. 加入 <span class="m">b</span>×<span class="m">d</span> 交互）；③ 借由独立先导数据预先锁定最小有意义改善 <span class="m">δ</span>——若改善区间上限低于 <span class="m">δ</span> 则拒绝实用增益预测，方向稳定相反则反驳方向预测，跨过 <span class="m">δ</span> 则结论待定；④ 借鉴对抗性协作范式分离数据采集与理论解释 <a class="cite" href="#r37">[37]</a>。此外，式（6）尚未含独立噪声因子，且 B1 与 D1 跨任务参数换算仍属开放问题。</p>
+<p class="noindent">其中 <span class="m">U</span> 为限定时间窗内报告“单一连贯体验”的概率，<span class="m">b</span> 由独立校准任务中单侧输入引发的跨侧响应标定并报告重测信度（避免循环定义，参考跨半球通路与双稳态知觉个体差异及干预范式 <a class="cite" href="#r12">[12,</a> <a class="cite" href="#r13">13]</a>），<span class="m">d</span> 为随机分级的<strong>互不相容输入冲突</strong>（要求两路信号在同一时间与参照系下对同一对象的同一属性提出不可同时满足的要求；并增设“特征差异大但逻辑相容，如红圆配蓝方”控制条件以防将内容多样性误作冲突；<span class="m">b</span>, <span class="m">d</span> 均仅在训练集中心化），<span class="m">Z</span> 含刺激可靠性、同源推断协变量 <a class="cite" href="#r42">[42]</a> 及行为协变量。核心方向预期为 <strong><span class="m">θ</span><sub>1</sub> &lt; 0 且 <span class="m">θ</span><sub>3</sub> &gt; 0</strong>（仅 50% 阈值随 <span class="m">b</span> 右移不足以成立，因主效应 <span class="m">θ</span><sub>2</sub><span class="m">b</span> 亦可平移阈值而不改变冲突斜率）。</p>
+<p><strong>模型区分与预注册约束：</strong>须明确指出，正交互方向本身尚不足以唯一锁定 ICET 机制——例如稳态线性扩散耦合下两侧差值 <span class="m">m</span> = 2<span class="m">d</span>/(1+<span class="m">c</span>+2<span class="m">b</span>)，若仿照竞争观察模型 <a class="cite" href="#r41">[41]</a> 令 logit <span class="m">U</span> = <span class="m">a</span> − <span class="m">k</span>|<span class="m">m</span>|（<span class="m">k</span>&gt;0），其混合偏导 4<span class="m">k</span>/(1+<span class="m">c</span>+2<span class="m">b</span>)² 亦严格为正。因此预注册须预先约定：① 分开询问“内容连贯”“互不相容内容同时出现”、信心、动作与正确率（单独设立主体数量题项区分跨视野知觉绑定与主体分裂），并列报告有无行为协变量结果；② 在预先锁定的 <span class="m">b</span> 比例尺上至少覆盖 <strong>3 档以上传递水平</strong>，对重复测量设被试随机截距与 <span class="m">d</span> 的随机斜率，按未见被试留出法以平均对数损失比较完整曲线（主效应模型、式 6 线性交互、倒数斜率竞争模型及感觉可靠性/报告偏差模型）；③ 借由先导数据预先锁定最小有意义改善 <span class="m">δ</span>——区间上限低于 <span class="m">δ</span> 则拒绝实用增益，方向稳定相反则反驳方向预测，跨过 <span class="m">δ</span> 则待定；④ 借鉴对抗性协作分离采集与解释 <a class="cite" href="#r37">[37]</a>。与同期条件 <span class="m">P</span> <a class="cite" href="#r41">[41]</a> 的实质判别还可在“大信号传递等价、小信号量化不敏感区不同”的通道对照中展开；此外，式（6）尚未含独立噪声因子，且不重选阈值将冲突参数跨任务迁移至闭环延迟容限仍属开放问题。</p>
 
 <!-- ==================== 附录 A、B、C ==================== -->
 <h1>7. 附录 A–C：微扰对照、数值方法与完整数学证明</h1>
@@ -615,8 +616,8 @@
 
 <p>在 1.4 s 轨迹 [0.35, 0.45 s) 施加反向微扰 ±0.05，测度 <span class="m">S</span> = |<span class="m">R</span><sub>扰动</sub>−<span class="m">R</span><sub>基线</sub>|/0.05（图 4A，每档 40 对）。探索扫描中弱耦合组（<span class="m">B</span>=0.25）最大均值位于 <span class="m">D</span>=0.75（0.03641 vs. 强耦合 0.01383，邻点 <span class="m">D</span>=0.60 为 0.03610，峰位本身未独立复验）。固定 <span class="m">D</span>=0.75 在独立新种子（<code>20283215</code>，40 对，10,000 次配对自助法）复算并加入匹配线性对照（<span class="m">α</span>=0）：非线性模型弱减强为 <strong>+0.02125</strong>（0.03490 vs. 0.01366，95% CI [0.01844, 0.02401]），而线性对照方向反转为 <strong>−0.00661</strong>（0.02327 vs. 0.02988，[−0.00688, −0.00633]），两差之差 <strong>+0.02786</strong>（[0.02492, 0.03072]）。该方向反转属当前参数下的探索性发现，值得另选种子与波形复验。图 4B 补充 6-16-4 tanh 分类基准（同一教师、800 固定评估样本、每轮 64 样本、学习率 0.28、动量 0.85、预算 320 轮、达标线 85%，<span class="m">n</span>=20）：KL 蒸馏 <a class="cite" href="#r38">[38]</a> 20/20 达标，REINFORCE <a class="cite" href="#r39">[39]</a> 9/20 达标、11 次右删失，320 轮限制平均等待时间分别为 57.45 与 299.50 轮（比值 5.21，配对自助区间 [4.87, 5.60]）。须注明两算法同时改变了反馈信息量与梯度更新规则，仅作补充工程基准而非意识证据。</p>
 
-<div class="figure-wrap">
-  <img src="simulation/figures/fig4_h3_security_distillation.png" alt="图 4：H3 微扰扫描与补充四分类学习曲线">
+<div class="figure-wrap" style="padding:3.5pt 5pt;">
+  <img src="simulation/figures/fig4_h3_security_distillation.png" alt="图 4：H3 微扰扫描与补充四分类学习曲线" style="width:90%;">
   <div class="figure-caption"><strong>图 4　附录 A 微扰敏感度扫描与补充四分类学习曲线（阴影为逐点 95% <span class="m">t</span> 区间）。</strong>（A）<span class="m">B</span>=0.25 vs. 1.35 的微扰响应扫描（<span class="m">n</span>=40）。（B）补充机器学习任务中 KL 蒸馏与 REINFORCE 准确率曲线（<span class="m">n</span>=20）。</div>
 </div>
 
@@ -681,6 +682,10 @@
   <li id="r38"><span class="ref-id">[38]</span>Hinton G, Vinyals O, Dean J (2015). Distilling the knowledge in a neural network. <a class="ext" href="https://arxiv.org/abs/1503.02531">arXiv:1503.02531</a></li>
   <li id="r39"><span class="ref-id">[39]</span>Williams RJ (1992). Simple statistical gradient-following algorithms for connectionist reinforcement learning. <em>Machine Learning</em>, 8: 229–256.</li>
   <li id="r40"><span class="ref-id">[40]</span>Benettin G, Galgani L, Giorgilli A, Strelcyn JM (1980). Lyapunov characteristic exponents for smooth dynamical systems and for Hamiltonian systems. Part 2. <em>Meccanica</em>, 15: 21–30. <a class="ext" href="https://doi.org/10.1007/BF02128237">doi:10.1007/BF02128237</a></li>
+  <li id="r41"><span class="ref-id">[41]</span>Bobadilla-Suarez S (2026). Unity requires physically enforced agreement. PsyArXiv (2026-11-17) / arXiv:2612.19061. <a class="ext" href="https://doi.org/10.31234/osf.io/dkqep_v1">doi:10.31234/osf.io/dkqep_v1</a></li>
+  <li id="r42"><span class="ref-id">[42]</span>Acerbi L, Dokka K, Angelaki DE, Ma WJ (2018). Bayesian comparison of explicit and implicit causal inference strategies in multisensory heading perception. <em>PLOS Comput. Biol.</em>, 14(7): e1006110. <a class="ext" href="https://doi.org/10.1371/journal.pcbi.1006110">doi:10.1371/journal.pcbi.1006110</a></li>
+  <li id="r43"><span class="ref-id">[43]</span>Lowet E, Roberts MJ, Peter A, Gips B, De Weerd P (2017). A quantitative theory of gamma synchronization in macaque V1. <em>eLife</em>, 6: e26642. <a class="ext" href="https://doi.org/10.7554/eLife.26642">doi:10.7554/eLife.26642</a></li>
+  <li id="r44"><span class="ref-id">[44]</span>Kraikivski P (2022). A Dynamic Mechanistic Model of Perceptual Binding. <em>Mathematics</em>, 10(7): 1135. <a class="ext" href="https://doi.org/10.3390/math10071135">doi:10.3390/math10071135</a></li>
 </ul>
 
 </body>

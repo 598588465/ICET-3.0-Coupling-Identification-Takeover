@@ -1,13 +1,23 @@
-# ICET 3.0 (v2.5) — Coupling Identification Under Input Conflict and Closed-Loop Takeover
+# ICET 3.0 (v2.5.1) — Coupling Identification Under Input Conflict and Closed-Loop Takeover
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25647143.svg)](https://doi.org/10.5281/zenodo.25647143)
+[![License: MIT / CC BY 4.0](https://img.shields.io/badge/License-MIT%20(Code)%20%2F%20CC%20BY%204.0%20(Paper)-00776E.svg)](LICENSE)
 
 **输入冲突下的双模块耦合辨识与闭环接管：信息因果涌现理论（ICET）的计算模型与体验报告预测**
 
 - **Author**: 李晟 (Sheng Li), Independent Researcher, Shenzhen, China
-- **Version**: `v2.5.0` (2026-12-25)
+- **Version**: `v2.5.1` (2026-12-26; initial Zenodo DOI: [10.5281/zenodo.25647143](https://doi.org/10.5281/zenodo.25647143))
+- **Citation (APA)**: Li, S. (2026). *Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET)*. Zenodo. https://doi.org/10.5281/zenodo.25647143
 - **Licenses**:
   - Code (`simulation/*.py`): **MIT License**
   - Manuscript, Figures & Simulation Outputs (`*.pdf`, `*.html`, `*.md`, `*.png`, `*.json`): **CC BY 4.0**
 - **AI Assistance Disclosure**: Under author direction and approval, Antigravity (Google DeepMind) and OpenAI Codex assisted with mathematical verification, Python implementation/testing, bibliographic checks, and manuscript editing. All theoretical framing, interpretation, and scholarly responsibility rest solely with Li Sheng.
+
+### What's New in `v2.5.1` (Theoretical & Bibliographic Refinement; Simulation Suite `v2.5.0` Unchanged)
+- Added official Zenodo DOI archival reference (`10.5281/zenodo.25647143`) and citation metadata.
+- Added comparative discussion & verified citations for **Bobadilla-Suarez (2026)** (*Unity requires physically enforced agreement*, PsyArXiv `doi:10.31234/osf.io/dkqep_v1` / `arXiv:2612.19061`), **Acerbi et al. (2018)**, **Lowet et al. (2017)**, and **Kraikivski (2022)**.
+- Tightened the operational definition of conflict `D` to distinguish **mutually incompatible demands on the same object/attribute** from **compatible feature diversity** (e.g., red circle + blue square), requiring a compatible-diversity control arm.
+- Strengthened Section 6 pre-registration criteria to test **≥3 pre-specified levels of independently calibrated `b`** on a fixed scale, distinguishing linear interaction `θ3 bd` from reciprocal-slope linear-coupling competitors (`−2k/(1+c+2b)`) and main-effect threshold shifts.
 
 ## Summary of Main Computational Results (v2.5)
 

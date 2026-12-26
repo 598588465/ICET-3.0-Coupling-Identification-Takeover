@@ -1,7 +1,7 @@
 {
   "upload_type": "publication",
   "publication_type": "preprint",
-  "title": "输入冲突下的双模块耦合辨识与闭环接管：信息因果涌现理论（ICET）的计算模型与体验报告预测 / Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET v2.5)",
+  "title": "输入冲突下的双模块耦合辨识与闭环接管：信息因果涌现理论（ICET）的计算模型与体验报告预测 / Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET v2.5.1)",
   "creators": [
     {
       "name": "Li, Sheng",
@@ -22,6 +22,6 @@
     "Split-Brain"
   ],
   "license": "cc-by-4.0",
-  "version": "2.5.0",
-  "notes": "Dual license: simulation code (simulation/*.py) is licensed under MIT; manuscript PDF/HTML/MD, figures, and JSON datasets are licensed under CC BY 4.0. AI technical assistance disclosure: Antigravity (Google DeepMind) and OpenAI Codex assisted with mathematical verification, Python implementation/testing, bibliographic checks, and editing under author direction and approval; sole human author and scholarly responsibility: Li Sheng (Shenzhen, China)."
+  "version": "2.5.1",
+  "notes": "v2.5.1 updates: adds comparative positioning against Bobadilla-Suarez (2026), Acerbi et al. (2018), Lowet et al. (2017), and Kraikivski (2022); tightens conflict D vs. compatible feature diversity; strengthens Eq. (6) pre-registration to >=3 calibrated b levels distinguishing linear interaction from reciprocal-slope linear-coupling models. Simulation suite v2.5.0 is unchanged (12/12 unit tests PASS, SHA-256 verified). Dual license: simulation code (simulation/*.py) under MIT; manuscript PDF/HTML/MD, figures, and JSON datasets under CC BY 4.0. AI technical assistance disclosure: Antigravity (Google DeepMind) and OpenAI Codex assisted with mathematical verification, Python implementation/testing, bibliographic checks, and editing under author direction and approval; sole human author and scholarly responsibility: Li Sheng (Shenzhen, China)."
 }

@@ -4,8 +4,8 @@
 
 - **作者（Author）**：李晟（Sheng Li）
 - **单位（Affiliation）**：独立研究者，中国深圳（Independent Researcher, Shenzhen, China）
-- **版本与日期**：Preprint Manuscript `v2.5` · 2026 年 12 月 25 日
-- **开源代码与许可**：代码（`simulation/*.py`）采用 **MIT 许可**；正文、图件与数据采用 **CC BY 4.0**。完整可复现包位于 `ICET_v2.5_Release_LiSheng`（主种子 `20261215`，含 12 项回归单测与 `simulation/results/manifest_sha256.json`）。
+- **版本与日期**：Preprint Manuscript `v2.5.1` · 2026 年 12 月 26 日（Zenodo 首发 DOI：[10.5281/zenodo.25647143](https://doi.org/10.5281/zenodo.25647143)）
+- **开源代码与许可**：代码（`simulation/*.py`）采用 **MIT 许可**；正文、图件与数据采用 **CC BY 4.0**。仓库位于 [598588465/ICET-3.0-Coupling-Identification-Takeover](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover)（仿真套件 `v2.5.0` 未改动，主种子 `20261215`，12/12 单测通过，SHA-256 校验清单一致）。
 - **边界声明**：本文 Stage 1 计算结果检验软件模型中的同步、耦合辨识与闭环跟踪，不构成对主观体验或物理湿件的实证验证。
 
 ---
@@ -32,15 +32,15 @@ In a separate 400-neuron LIF spiking controller (Experiment D1), pair-based mult
 
 ## 1. 学术渊源、代表性先例与定位边界
 
-当两个决策模块在相同外部输入下作出一致选择时，外部观察者如何分辨这种一致来自内部因果交互，还是来自外部输入本就同源？在早期手稿与 ICET 3.0 框架中，李晟将共同输入在限定条件下掩盖内部断联的现象称为**同源锁步（homologous lockstep）**，并将分级输入冲突探针（实验 B）与在线闭环局部接管（实验 D）置于同一研究问题之下。为准确界定学术增量，表 1 列出本次文献检索中识别的代表性先例与术语边界（注：范围性筛选不宣称穷尽全球全部先例）。
+当两个决策模块在相同外部输入下作出一致选择时，外部观察者如何分辨这种一致来自内部因果交互，还是来自外部输入本就同源？在既有裂脑、神经同步、跨半球干预与意识统一研究的基础上，李晟提出信息因果涌现理论（ICET）综合假说，将共同输入在限定条件下掩盖内部断联的现象称为**同源锁步（homologous lockstep）**，聚焦检验如下待验预测：**独立标定的跨侧有效传递强度调节分级输入冲突与连贯体验报告曲线的斜率，并探索该关系能否跨任务预测闭环接管中的延迟容限**。表 1 列出本次文献检索中识别的代表性先例（含同期近邻预印本 Bobadilla-Suarez 2026 [41]）与术语边界（注：范围性筛选不宣称穷尽全球全部先例）。
 
-**表 1　ICET 各组成主张的代表性公开先例、术语边界与本稿（v2.5）定位**
+**表 1　ICET 各组成主张的代表性公开先例、术语边界与本稿（v2.5.1）定位**
 
 | 主张与模块 | 本次检索识别的代表性先例 | 术语界定与本稿增量定位 |
 | --- | --- | --- |
 | **T1 因果组织与“因果涌现”术语** | Chalmers (1995) 组织不变性 [1]；Tononi (2004, 2016) 与 IIT 4.0 (2023) [2–4]；Chang 等 (2020) 信息闭包理论 ICT [5]；Popiel 等 (2020) 临界涌现 [6]；Hoel 等 (2013) 有效信息因果涌现 [7]。 | 本文“涌现”指拟解释的高层次体验现象，**未计算** Hoel 等 (2013) 跨尺度有效信息（EI）；T1 保留为待检验理论前提，本文未作物理载体检验。 |
-| **T2/T3 裂脑共同驱动、连接阈值与跨侧知觉** | Sperry (1977) 双侧重复输入致行为难辨 [8]；Sergent (1986) 冲突下皮层下协调 [9]；Pinto 等 (2017) 与 de Haan 等 (2020) 裂脑统一性综述 [10, 11]；Genç 等 (2011) 与 Chiappini 等 (2022) 跨半球通路与双稳态知觉 [12, 13]；Bekir 等 (2026) 床边行为与 Santander 等 (2025, *PNAS*) 功能整合阈值及外源同步解释 [14, 15]。 | 共同输入掩盖断联的定性直觉已有先例；本稿明确限定冲突探针在**稀疏行为采样**下的辨识增益，并提出独立标定传递强度、控制任务表现后预先预测体验报告曲线的交互检验。 |
-| **B1 同步动力学与驱动差分析** | Wilson–Cowan (1972)、Wong–Wang (2006) 决策模型 [16, 17]；Teramae & Tanaka (2004) 共同噪声同步 [18]；Pecora & Carroll (1998) 主稳定函数 [19]；Mancilla 等 (2007)、Lowet 等 (2015) 耦合与驱动差 [20, 21]；Pham 等 (2009) 随机收缩界 [22]；Bolhasani 等 (2017, *Phys. Rev. E*) 共同输入到达时差同步 [23]；R. Lautenbacher 等 (2024) 广义 FitzHugh–Nagumo 同步定理 3 [24]。 | 令 $r=D=\sigma=I_0=0$，变量代换 $\kappa=\sqrt{c\tau_m/\tau_a}$、$s=\kappa t/\tau_m$、$z_1=u$、$z_2=ca/\kappa$ 恢复 [24] 式 (11c)/(17) 定理 3（$2B>\alpha\beta-1 \Rightarrow B>0.62$）；本稿补上 2 ms 时延与慢适应精确边界、匹配线性对照及稀疏采样 AUC。 |
+| **T2/T3 裂脑共同驱动、连接阈值与跨侧知觉** | Sperry (1977) 双侧重复输入致行为难辨 [8]；Sergent (1986) 冲突下皮层下协调 [9]；Pinto 等 (2017)、de Haan 等 (2020) 综述 [10, 11]；Genç 等 (2011)、Chiappini 等 (2022) 跨半球通路与双稳态知觉 [12, 13]；Acerbi 等 (2018) 线索可靠性与同源推断 [42]；Kraikivski (2022) 未连接双脑同刺激讨论 [44]；Bekir 等 (2026)、Santander 等 (2025, *PNAS*) [14, 15]；同期 Bobadilla-Suarez (2026) 物理强制一致条件 $P$ 及递归观察竞争模型 [41]。 | 共同驱动直觉与物理统一必要条件均有先例；与 [41]（聚焦重叠表征的超噪声双向纠错及量化分辨率）互补，本稿限定稀疏采样辨识增益，聚焦独立标定传递强度调节冲突斜率（区分相容多样性与互不相容冲突）。 |
+| **B1 同步动力学与驱动差分析** | Wilson–Cowan (1972)、Wong–Wang (2006) 决策模型 [16, 17]；Teramae & Tanaka (2004) 共同噪声同步 [18]；Pecora & Carroll (1998) 主稳定函数 [19]；Mancilla 等 (2007)、Lowet 等 (2015, 2017) 耦合与驱动差 [20, 21, 43]；Pham 等 (2009) 随机收缩界 [22]；Bolhasani 等 (2017, *Phys. Rev. E*) 到达时差同步 [23]；R. Lautenbacher 等 (2024) 广义 FitzHugh–Nagumo 同步定理 3 [24]。 | 令 $r=D=\sigma=I_0=0$，变量代换 $\kappa=\sqrt{c\tau_m/\tau_a}$、$s=\kappa t/\tau_m$、$z_1=u$、$z_2=ca/\kappa$ 恢复 [24] 式 (11c)/(17) 定理 3（$2B>\alpha\beta-1 \Rightarrow B>0.62$）；本稿补上 2 ms 时延与慢适应精确边界、匹配线性对照及稀疏采样 AUC。 |
 | **T4/D1 在线替代、STDP 与回放扰动** | Moravec (1977)、Chalmers (2012) 与 Wiley & Koene (2015) 渐进替换讨论 [25–27]；Bi & Poo (1998) 与 Gütig 等 (2003) 乘性 STDP [28, 29]；Hogri 等 (2015) 与 Buccelli 等 (2019) 闭环替代 [30, 31]；Zaaimi 等 (2023)、I. Grennan 等 (2025) 闭环/回放对照 [32, 33]；同期研究 Neukart (2026, *BioSystems* 269) 与 Pacheco Alvaro (2026a, 2026b) [34–36]。 | 静默、回放、延迟与扰动组合已有近邻方案；v2.5 在隐藏极性任务中定量比较成对 STDP、等范数冻结对照与 20 ms 计数协方差读出，并检验同相回放面对被控对象未见外扰的恢复差。 |
 
 ---
@@ -53,7 +53,7 @@ In a separate 400-neuron LIF spiking controller (Experiment D1), pair-based mult
 | --- | --- | --- | --- |
 | **T1** | 因果组织与载体（理论前提） | 假设意识从物质系统实现的细粒度闭环因果组织中涌现；检验跨载体等价须预先指定拟保持的状态、允许干预、时间分辨率与误差容限。 | **未检验**（待未来活体与清醒人类实验） |
 | **T2** | $B_{\text{int}} \times D_{\text{ext}} \times \eta$ 耦合与分叉 | 内部有效耦合、外部信息源分叉与内源噪声共同影响分布式系统维持协调的能力。第一阶段聚焦固定噪声下的双变量 $B \times D$ 交互；三因素强命题另待 $B \times D \times \sigma$ 全因子检验。 | 模型内 $B \times D$ 扫描、零冲突噪声扫描与匹配线性对照（H1） |
-| **T3** | 稀疏观测下的冲突辨识 | 在限定任务、信噪比与**稀疏行为观测**条件下，给两侧施加分级差异输入有助于提高对内部有效耦合的辨别力；收益随采样密度、耦合间距与动力学模型变化。 | 零噪声同初史锁步校验与 1,000 对稀疏符号 AUC 检验 |
+| **T3** | 稀疏观测下的冲突辨识 | 在限定任务、信噪比与**稀疏行为观测**条件下，给两侧施加针对**同一对象/同一属性的互不相容差异输入**（区别于相容的特征多样性）有助于提高对内部有效耦合的辨别力；收益随采样密度、耦合间距与动力学模型变化。 | 零噪声同初史锁步校验与 1,000 对稀疏符号 AUC 检验 |
 | **T4** | 在线闭环接管（候选条件） | 持续在线交互、有效读出对齐与较低反馈延迟是局部模块替代后维持任务跟踪与抗外扰恢复的功能条件；逐级渐进替代与主体延续另需独立实验与身份准则。 | 软件脉冲网络整模块切换、读出对照与外扰恢复（H2） |
 
 ---
@@ -164,7 +164,9 @@ $$w_{\text{read}} = \frac{W_{BA}\, p_A}{N \cdot 0.00095} \tag{5}$$
 
 $$\text{logit}\, U = \theta_0 + \theta_1 d + \theta_2 b + \theta_3 (b \times d) + \gamma^T Z \tag{6}$$
 
-其中 $U$ 为限定时间窗内报告“单一连贯体验”的概率，$b$ 由独立校准任务中单侧输入引发的跨侧响应标定并报告重测信度（避免循环定义，参考跨半球通路与双稳态知觉个体差异及干预范式 [12, 13]），$d$ 为随机分级的输入冲突（$b, d$ 均仅在训练集中心化），$Z$ 含刺激与行为协变量。核心方向预期为 **$\theta_1 < 0$ 且 $\theta_3 > 0$**。预注册须预先约定：① 分开询问“内容连贯”“互不相容内容同时出现”、信心、动作与正确率（单独设立主体数量题项并检验理解一致性，区分跨视野知觉绑定与主体分裂），并列报告有无行为协变量结果；② 对重复测量设被试随机截距与 $d$ 的随机斜率，按未见被试留出法以平均对数损失改善比较（含 $b, d$ 主效应 vs. 加入 $b \times d$ 交互）；③ 借由独立先导数据预先锁定最小有意义改善 $\delta$——若改善区间上限低于 $\delta$ 则拒绝实用增益预测，方向稳定相反则反驳方向预测，跨过 $\delta$ 则结论待定；④ 借鉴对抗性协作范式分离数据采集与理论解释 [37]。此外，式（6）尚未含独立噪声因子，且 B1 与 D1 跨任务参数换算仍属开放问题。
+其中 $U$ 为限定时间窗内报告“单一连贯体验”的概率，$b$ 由独立校准任务中单侧输入引发的跨侧响应标定并报告重测信度（避免循环定义，参考跨半球通路与双稳态知觉个体差异及干预范式 [12, 13]），$d$ 为随机分级的**互不相容输入冲突**（要求两路信号在同一时间与参照系下对同一对象的同一属性提出不可同时满足的要求；并增设“特征差异大但逻辑相容，如红圆配蓝方”控制条件以防将内容多样性误作冲突；$b, d$ 均仅在训练集中心化），$Z$ 含刺激可靠性、同源推断协变量 [42] 及行为协变量。核心方向预期为 **$\theta_1 < 0$ 且 $\theta_3 > 0$**（仅 50% 阈值随 $b$ 右移不足以成立，因主效应 $\theta_2 b$ 亦可平移阈值而不改变冲突斜率）。
+
+**模型区分与预注册约束**：须明确指出，正交互方向本身尚不足以唯一锁定 ICET 机制——例如稳态线性扩散耦合下两侧差值 $m = 2d/(1+c+2b)$，若仿照竞争观察模型 [41] 令 $\text{logit}\, U = a - k|m|$（$k > 0$），其混合偏导 $4k/(1+c+2b)^2$ 亦严格为正。因此预注册须预先约定：① 分开询问“内容连贯”“互不相容内容同时出现”、信心、动作与正确率（单独设立主体数量题项区分跨视野知觉绑定与主体分裂），并列报告有无行为协变量结果；② 在预先锁定的 $b$ 比例尺上至少覆盖 **3 档以上传递水平**，对重复测量设被试随机截距与 $d$ 的随机斜率，按未见被试留出法以平均对数损失比较完整曲线（主效应模型、式 6 线性交互、倒数斜率竞争模型及感觉可靠性/报告偏差模型）；③ 借由先导数据预先锁定最小有意义改善 $\delta$——区间上限低于 $\delta$ 则拒绝实用增益，方向稳定相反则反驳方向预测，跨过 $\delta$ 则待定；④ 借鉴对抗性协作分离采集与解释 [37]。与同期条件 $P$ [41] 的实质判别还可在“大信号传递等价、小信号量化不敏感区不同”的通道对照中展开；此外，式（6）尚未含独立噪声因子，且不重选阈值将冲突参数跨任务迁移至闭环延迟容限仍属开放问题。
 
 ---
 
@@ -239,3 +241,7 @@ $$\text{logit}\, U = \theta_0 + \theta_1 d + \theta_2 b + \theta_3 (b \times d) 
 38. Hinton G, Vinyals O, Dean J (2015). Distilling the knowledge in a neural network. https://arxiv.org/abs/1503.02531
 39. Williams RJ (1992). Simple statistical gradient-following algorithms for connectionist reinforcement learning. *Machine Learning*, 8: 229–256.
 40. Benettin G, Galgani L, Giorgilli A, Strelcyn JM (1980). Lyapunov characteristic exponents for smooth dynamical systems and for Hamiltonian systems. Part 2. *Meccanica*, 15: 21–30. https://doi.org/10.1007/BF02128237
+41. Bobadilla-Suarez S (2026). Unity requires physically enforced agreement. PsyArXiv (2026-11-17) / arXiv:2612.19061. https://doi.org/10.31234/osf.io/dkqep_v1
+42. Acerbi L, Dokka K, Angelaki DE, Ma WJ (2018). Bayesian comparison of explicit and implicit causal inference strategies in multisensory heading perception. *PLOS Comput. Biol.*, 14(7): e1006110. https://doi.org/10.1371/journal.pcbi.1006110
+43. Lowet E, Roberts MJ, Peter A, Gips B, De Weerd P (2017). A quantitative theory of gamma synchronization in macaque V1. *eLife*, 6: e26642. https://doi.org/10.7554/eLife.26642
+44. Kraikivski P (2022). A Dynamic Mechanistic Model of Perceptual Binding. *Mathematics*, 10(7): 1135. https://doi.org/10.3390/math10071135
