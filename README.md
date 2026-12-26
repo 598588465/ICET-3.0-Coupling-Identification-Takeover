@@ -4,7 +4,9 @@
 
 李晟 / Sheng Li · Independent Researcher, Shenzhen, China · Track A v2.5.2 · 26 December 2026
 
-[English paper (PDF)](English/ICET_v2.5.2_English.pdf) · [English HTML source](English/ICET_v2.5.2_English.html) · [中文原稿 v2.5.1](ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.pdf) · [Zenodo version history](https://doi.org/10.5281/zenodo.25647142)
+[English PDF](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/download/v2.5.2/ICET_v2.5.2_English.pdf) · [中文原稿 v2.5.1](ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.pdf) · [复现包 Full ZIP](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/download/v2.5.2/ICET_3.0_Track_A_v2.5.2.zip) · [发行说明 Release notes](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/tag/v2.5.2)
+
+[**引用本版 Cite v2.5.2**](https://doi.org/10.5281/zenodo.25649852) · [最新版本 Latest version](https://doi.org/10.5281/zenodo.25647142) · [English HTML source](English/ICET_v2.5.2_English.html)
 
 ## What does ICET predict?
 
@@ -23,7 +25,7 @@ This study tests coordination, coupling identification and feedback recovery in 
 
 The Chinese source files are preserved for comparison. Their first-release DOI refers to [v2.5.0](https://doi.org/10.5281/zenodo.25647143). Use [v2.5.1](https://doi.org/10.5281/zenodo.25647442) to cite that specific revision, or the [series DOI](https://doi.org/10.5281/zenodo.25647142) for all versions.
 
-**Citation**　Li, S. (2026). *Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET)*. Track A, v2.5.2. [GitHub release](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/tag/v2.5.2).
+**Citation**　Li, S. (2026). *Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET)*. Track A, v2.5.2. Zenodo. [10.5281/zenodo.25649852](https://doi.org/10.5281/zenodo.25649852).
 
 **Licensing and assistance**　Code is licensed under MIT. The manuscript, figures and data are licensed under CC BY 4.0. See [LICENSE](LICENSE). Antigravity and OpenAI Codex assisted with analysis checks, code, testing, literature checks, translation and editing. Sheng Li is the sole author.
 
@@ -59,6 +61,8 @@ All 6 generated outputs (`4 PNG + 2 JSON`) and their batch SHA-256 checksums are
 The English figure script uses the archived numeric arrays and writes to English/figures/. The four figures use DejaVu Sans, 300 dpi and 8.0 × 2.95 inch canvases. See the [English manifest](English/manifest.json). Library versions and fonts can change PNG bytes. Run **python verify_archive.py** on the original download before regenerating files.
 
 ## Repository Layout
+- `English/` — English v2.5.2 paper, HTML source, figures and checksums
+- `verify_archive.py` — Checks both file manifests
 - `ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.pdf` — Original Chinese v2.5.1 preprint PDF (portable relative-path build)
 - `ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.html` — Editable HTML source (uses relative `simulation/figures/*.png` paths)
 - `ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.md` — Editable Markdown source
