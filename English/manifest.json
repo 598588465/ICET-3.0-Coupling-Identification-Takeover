@@ -1,0 +1,29 @@
+{
+  "version": "2.5.2",
+  "files": {
+    "ICET_v2.5.2_English.html": {
+      "bytes": 77594,
+      "sha256": "0c6c172f68d016f2bc0f734e45923be4228e771dc718174b40ef5381870dbaab"
+    },
+    "ICET_v2.5.2_English.pdf": {
+      "bytes": 1247385,
+      "sha256": "22045a649dc387b3107679f718e94dd65114c69a509766402e5e08fb7ee82026"
+    },
+    "figures/fig1_phase_diagram.png": {
+      "bytes": 104683,
+      "sha256": "3a431d636436c4224cb10010c67e49f1ada65a900069ad19f19ebb716fa1b453"
+    },
+    "figures/fig2_lockstep_and_noise.png": {
+      "bytes": 193440,
+      "sha256": "0fd4690fe67f7bf0d35e793a358e982ecd811c5b7bd21991745f33e1d44c1055"
+    },
+    "figures/fig3_d1_spiking_silencing.png": {
+      "bytes": 208868,
+      "sha256": "85957d7ecfb190fb0d74088e81bfb0a919789bab242586e7cd8546f1e4a963ab"
+    },
+    "figures/fig4_h3_security_distillation.png": {
+      "bytes": 175386,
+      "sha256": "2577aa351d9c8b27c3c0b2f51b04365fe27ec1825ffb953916a408ce34b48d84"
+    }
+  }
+}

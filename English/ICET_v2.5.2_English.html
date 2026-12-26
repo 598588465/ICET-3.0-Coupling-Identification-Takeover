@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET)</title>
+<style>
+  @page {
+    size: A4;
+    margin: 18mm 17mm 18mm 17mm;
+    @top-left {
+      content: "ICET 3.0 · TRACK A · ENGLISH EDITION · v2.5.2";
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      font-size: 6.7pt; font-weight: 600; color: #64748B; letter-spacing: 0.3pt;
+      border-bottom: 0.5pt solid #CBD5E1; padding-bottom: 2.5pt;
+    }
+    @top-right {
+      content: "Li (2026) · Coupling Identification & Closed-Loop Takeover";
+      font-family: "Georgia", "Times New Roman", serif;
+      font-size: 7.2pt; font-weight: 600; color: #153452;
+      border-bottom: 0.5pt solid #CBD5E1; padding-bottom: 2.5pt;
+    }
+    @bottom-left {
+      content: "Sheng Li (Shenzhen, China) · ICET 3.0 Track A v2.5.2 · CC BY 4.0";
+      font-family: "Georgia", serif;
+      font-size: 6.9pt; color: #64748B;
+    }
+    @bottom-right {
+      content: "Page " counter(page) " of " counter(pages);
+      font-family: "Georgia", serif;
+      font-size: 7.3pt; font-weight: 600; color: #334155;
+    }
+  }
+  @page :first {
+    margin-top: 14mm;
+    @top-left { content: none; border: none; }
+    @top-right { content: none; border: none; }
+  }
+  * { box-sizing: border-box; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+  body {
+    font-family: "Georgia", "Cambria", "Times New Roman", serif;
+    font-size: 8.65pt; line-height: 1.50; color: #1A202C; margin: 0; padding: 0;
+  }
+  a { color: #00776E; text-decoration: none; }
+  a.ext { border-bottom: 0.4pt dotted #00776E; }
+  a.cite { color: #153452; font-weight: 700; }
+
+  .paper-header {
+    border-top: 2.8pt solid #153452; border-bottom: 0.8pt solid #94A3B8;
+    padding: 8pt 0 7pt 0; margin-bottom: 7pt;
+  }
+  .paper-kicker {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 7pt; font-weight: 700; letter-spacing: 0.8pt;
+    color: #00776E; text-transform: uppercase; margin-bottom: 3pt;
+  }
+  .paper-title {
+    font-family: "Georgia", "Cambria", serif;
+    font-size: 14.8pt; font-weight: 700; color: #153452; line-height: 1.24; margin: 0 0 5pt 0;
+  }
+  .author-bar {
+    display: flex; justify-content: space-between; align-items: baseline;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 8.2pt; color: #334155; border-top: 0.5pt solid #E2E8F0; padding-top: 4pt;
+  }
+  .author-name { font-weight: 700; color: #153452; font-size: 9.2pt; }
+  .open-data-bar {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 7.2pt; color: #065F46; background: #ECFDF5;
+    border: 0.5pt solid #A7F3D0; border-radius: 2.5pt;
+    padding: 3pt 7.5pt; margin-top: 4.5pt; line-height: 1.42;
+  }
+
+  .core-thesis-box {
+    background: #F0FDF9; border: 0.7pt solid #0D9488; border-left: 3.2pt solid #153452;
+    border-radius: 2.5pt; padding: 5.5pt 9pt; margin: 5.5pt 0 6.5pt 0; font-size: 8.1pt; line-height: 1.48;
+    break-inside: avoid;
+  }
+  .core-thesis-title {
+    font-family: "Segoe UI", Arial, sans-serif; font-size: 8pt; font-weight: 800;
+    color: #153452; text-transform: uppercase; letter-spacing: 0.4pt; margin-bottom: 2.5pt;
+  }
+  .core-thesis-box p { text-indent: 0; margin: 0 0 2.5pt 0; }
+  .core-thesis-box p:last-child { margin-bottom: 0; }
+
+  .abstract-box {
+    background: #F8FAFC; border-left: 2.6pt solid #153452;
+    border-top: 0.5pt solid #E2E8F0; border-right: 0.5pt solid #E2E8F0; border-bottom: 0.5pt solid #E2E8F0;
+    padding: 6.5pt 9.5pt; margin: 5.5pt 0 6.5pt 0; font-size: 8.15pt; line-height: 1.48;
+  }
+  .abstract-label {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-weight: 800; color: #153452; font-size: 8.4pt; text-transform: uppercase; letter-spacing: 0.4pt; margin-bottom: 3pt;
+  }
+  .keywords { margin-top: 4pt; padding-top: 3pt; border-top: 0.4pt dashed #CBD5E1; font-size: 7.5pt; color: #334155; }
+
+  .highlights-box {
+    background: #FFFBEB; border: 0.5pt solid #FDE68A; border-left: 2.6pt solid #B4740F;
+    padding: 5pt 9pt; margin: 5pt 0 7pt 0; font-size: 7.8pt; line-height: 1.42; break-inside: avoid;
+  }
+  .highlights-box ul { margin: 2pt 0 0 0; padding-left: 14pt; }
+  .highlights-box li { margin-bottom: 1.5pt; }
+
+  h1 {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 10.6pt; font-weight: 800; color: #153452;
+    border-bottom: 1pt solid #153452; padding-bottom: 2pt;
+    margin: 9.5pt 0 4.5pt 0; break-after: avoid;
+  }
+  h2 {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    font-size: 9pt; font-weight: 700; color: #00776E;
+    margin: 6.5pt 0 2.5pt 0; break-after: avoid;
+  }
+  p { margin: 0 0 4.2pt 0; text-align: justify; text-indent: 1.4em; }
+  p.noindent { text-indent: 0; }
+  ul, ol { margin: 2pt 0 4.2pt 0; padding-left: 15pt; }
+  li { margin-bottom: 1.8pt; text-align: justify; }
+
+  .m { font-family: "Cambria Math", "Cambria", "Georgia", serif; font-style: italic; font-size: 9pt; }
+  sub, sup { font-size: 72%; line-height: 0; }
+
+  .eq-row {
+    display: flex; justify-content: space-between; align-items: center;
+    background: #F8FAFC; border-top: 0.45pt solid #E2E8F0; border-bottom: 0.45pt solid #E2E8F0;
+    padding: 3.5pt 9pt; margin: 3.8pt 0 4.5pt 0; break-inside: avoid;
+  }
+  .eq-main { flex: 1; text-align: center; font-family: "Cambria", "Georgia", serif; font-size: 9pt; color: #0F172A; }
+  .eq-tag { font-family: "Cambria", "Georgia", serif; font-size: 8pt; color: #475569; margin-left: 8pt; white-space: nowrap; }
+
+  .prop-box {
+    background: #F8FAFC; border-left: 2.4pt solid #00776E;
+    border-top: 0.45pt solid #E2E8F0; border-right: 0.45pt solid #E2E8F0; border-bottom: 0.45pt solid #E2E8F0;
+    padding: 5pt 8.5pt; margin: 4.5pt 0 5.5pt 0; font-size: 8pt; line-height: 1.46; break-inside: avoid;
+  }
+  .prop-box p { text-indent: 0; margin: 0 0 2.5pt 0; }
+  .prop-box p:last-child { margin-bottom: 0; }
+
+  .table-wrap { margin: 5pt 0 6.5pt 0; break-inside: avoid; }
+  .table-caption {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 7.8pt; font-weight: 700; color: #153452; margin-bottom: 2.5pt; break-after: avoid;
+  }
+  table {
+    width: 100%; border-collapse: collapse; font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 7.2pt; line-height: 1.36;
+    border-top: 1.3pt solid #153452; border-bottom: 1.3pt solid #153452;
+  }
+  thead { display: table-header-group; }
+  tr { break-inside: avoid; }
+  th {
+    background: #F1F5F9; color: #153452; font-weight: 700; text-align: left;
+    padding: 3.2pt 4pt; border-bottom: 0.8pt solid #153452;
+  }
+  td {
+    padding: 3pt 4pt; border-bottom: 0.35pt solid #E2E8F0;
+    vertical-align: top; text-align: left;
+  }
+  table.num td { white-space: nowrap; }
+  table.num td.wrap { white-space: normal; }
+  tbody tr:last-child td { border-bottom: none; }
+
+  .figure-wrap {
+    border: 0.55pt solid #CBD5E1; background: #FFFFFF; border-radius: 2.5pt;
+    padding: 4.5pt 5.5pt 4pt 5.5pt; margin: 4.5pt 0 6pt 0; text-align: center; break-inside: avoid;
+  }
+  .figure-wrap img { width: 100%; height: auto; display: block; margin: 0 auto; }
+  .figure-caption { font-family: "Segoe UI", Arial, sans-serif; font-size: 7.35pt; color: #334155; margin-top: 3.5pt; text-align: justify; line-height: 1.38; }
+  .figure-caption strong { color: #153452; }
+
+  .cope-box {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 7.4pt; color: #1E293B; background: #F8FAFC;
+    border: 0.5pt solid #CBD5E1; border-left: 2.4pt solid #153452;
+    padding: 4.5pt 8pt; margin: 4pt 0 5pt 0; line-height: 1.44; break-inside: avoid;
+  }
+  .cope-box p { text-indent: 0; margin: 0 0 2.5pt 0; }
+  .cope-box p:last-child { margin-bottom: 0; }
+
+  .ref-list {
+    list-style: none; padding-left: 0; margin: 1.5pt 0 0 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 6.1pt; line-height: 1.20; color: #1E293B;
+    column-count: 2; column-gap: 9.5pt;
+  }
+  .ref-list li {
+    margin-bottom: 0.85pt; padding-left: 15.5pt; text-indent: -15.5pt;
+    text-align: left; break-inside: avoid; overflow-wrap: anywhere;
+  }
+  .ref-id { display: inline-block; width: 14pt; font-weight: 700; color: #153452; text-indent: 0; }
+  code { font-family: "Consolas", "Courier New", monospace; font-size: 7.2pt; background: #F1F5F9; padding: 0.2pt 2pt; border-radius: 2pt; }
+</style>
+</head>
+<body>
+
+<!-- ==================== PAGE 1: TITLE, CORE PROPOSITION, ABSTRACT, HIGHLIGHTS ==================== -->
+<div class="paper-header">
+  <div class="paper-kicker">Computational neuroscience · Preprint · Track A · English edition v2.5.2</div>
+  <div class="paper-title">Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET)</div>
+  <div class="author-bar">
+    <div><span class="author-name">Sheng Li</span> &nbsp;<span style="color:#475569;">Independent Researcher, Shenzhen, China</span></div>
+    <div>December 26, 2026</div>
+  </div>
+  <div class="open-data-bar">
+    Python code (MIT), data and manuscript (CC BY 4.0) are available on <a class="ext" href="https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover">GitHub</a>. The <a class="ext" href="https://doi.org/10.5281/zenodo.25647142">Zenodo series</a> includes the <a class="ext" href="https://doi.org/10.5281/zenodo.25647442">v2.5.1 computational archive</a>. The English edition reports the same simulations.
+  </div>
+</div>
+
+<div class="core-thesis-box">
+  <div class="core-thesis-title">The ICET hypothesis and the scope of this study</div>
+<p><strong>Information-Causal Emergence Theory (ICET) proposes that internal effective causal coupling, external informational divergence and endogenous noise jointly predict a system’s capacity to sustain unified experience.</strong> The hypothesis further predicts that the relationship generalizes across tasks and physical substrates when system boundaries, timescales and measurement procedures are specified in advance.</p>
+<p>We examine how input conflict reveals coupling in a decision model and how feedback affects recovery in a spiking controller. These simulations measure coordination and control. Whether the same variables predict reports of a unified experience remains an empirical question.</p>
+</div>
+
+<div class="abstract-box">
+  <div class="abstract-label">Abstract</div>
+<p class="noindent">Two modules can make identical choices because they interact or because they receive the same input. When does input conflict help an observer tell these explanations apart? We studied a delayed two-module decision model and derived the transverse linear stability boundary at the unforced origin for a 2 ms delay (<i>B</i>* ≈ 0.59651). At zero delay, <i>B</i> &gt; 0.620 suffices for our forced mean-square error bound. Increasing conflict amplitude from 0 to 0.35 widened the mean synchrony gap between strongly coupled and disconnected modules by 0.4564 (95% CI 0.4374–0.4755). The corresponding increase in a matched linear control was 0.2022. Across 1,000 paired trials, a classifier based on five sampled action pairs improved from an ROC area of 0.5986 to 0.9953. With 2,000 samples, the nonlinear model already yielded an area of 0.9999 without conflict.</p>
+<p class="noindent">In a separate 400-neuron controller, one module took over after the other was silenced. Across 24 paired seeds, mean tracking scores fell from 0.8138 at a 2 ms delay per path to 0.6870 at 18 ms. At 2 ms, a readout based on spike counts in 20 ms bins scored 0.8556, exceeding the timing-based readout. The task therefore does not establish that precise spike timing is necessary. After an unexpected perturbation, feedback reduced the 300 ms RMS recovery error from 0.1090 under matched replay to 0.0995. We propose a separate human study to test whether independently calibrated transmission moderates the effect of incompatible inputs on reported perceptual coherence.</p>
+  <div class="keywords"><strong>Keywords:</strong> Information-Causal Emergence Theory (ICET); Input Conflict; Coupling Identification; Delay Differential Equations; Spiking Neural Networks; Pair-Based STDP; Closed-Loop Control; Unity of Consciousness</div>
+</div>
+
+<div class="highlights-box">
+  <strong style="color:#92400E;">Research Highlights</strong>
+  <ul>
+    <li>For a 2 ms delay, the stability boundary at the unforced origin is <i>B</i>* ≈ 0.59651.</li>
+    <li>Input conflict improves identification of coupling when only a few actions are observed.</li>
+    <li>A spike-count readout also supports takeover. Feedback improves recovery after a perturbation.</li>
+    <li>The proposed human study compares conflict slopes across at least three calibrated levels of transmission.</li>
+  </ul>
+</div>
+
+<!-- ==================== SECTION 1 ==================== -->
+<h1>1. Theoretical Positioning, Representative Prior Work, and Scope</h1>
+
+<p>Shared input can make disconnected modules appear coordinated. We call this effect <strong>homologous lockstep</strong>. Experiment B1 asks when incompatible inputs reveal the difference between common drive and internal coupling. Experiment D1 asks how a trained controller responds to delay and unexpected perturbations. For human observers, we predict that stronger independently calibrated transmission will weaken the effect of conflict on reports of a coherent experience. Whether this relationship also predicts delay tolerance in another task remains open. Table 1 places these questions alongside related work, including Bobadilla-Suarez <a class="cite" href="#r41">[41]</a>.</p>
+
+<div class="table-wrap">
+  <div class="table-caption">Table 1. Representative prior literature, terminological boundaries, and scoped contributions of this report (v2.5.2)</div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:18%;">Component</th>
+        <th style="width:45%;">Representative Precedents Identified</th>
+        <th style="width:37%;">Terminology &amp; Scoped Contribution</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>T1. Causal organization &amp; "emergence"</strong></td>
+        <td>Chalmers (1995) organizational invariance <a class="cite" href="#r1">[1]</a>; Tononi (2004, 2016) and IIT 4.0 (2023) <a class="cite" href="#r2">[2–4]</a>; Chang et al. (2020) Information Closure Theory (ICT) <a class="cite" href="#r5">[5]</a>; Popiel et al. (2020) criticality <a class="cite" href="#r6">[6]</a>; Hoel et al. (2013) causal emergence <a class="cite" href="#r7">[7]</a>.</td>
+        <td>"Emergence" denotes the target macro-level phenomenon; we do <strong>not</strong> compute Hoel et al.'s cross-scale effective information (EI). T1 remains an untested theoretical premise here.</td>
+      </tr>
+      <tr>
+        <td><strong>T2/T3. Split-brain drive, thresholds &amp; unity</strong></td>
+        <td>Sperry (1977) bilateral duplication masking separation <a class="cite" href="#r8">[8]</a>; Sergent (1986) subcortical coordination <a class="cite" href="#r9">[9]</a>; Pinto et al. (2017), de Haan et al. (2020) <a class="cite" href="#r10">[10,</a> <a class="cite" href="#r11">11]</a>; Genç et al. (2011), Chiappini et al. (2022) interhemispheric connectivity &amp; bistable perception <a class="cite" href="#r12">[12,</a> <a class="cite" href="#r13">13]</a>; Acerbi et al. (2018) causal inference <a class="cite" href="#r42">[42]</a>; Kraikivski (2022) dual-brain common stimulus <a class="cite" href="#r44">[44]</a>; Bekir et al. (2026), Santander et al. (2025, <em>PNAS</em>) <a class="cite" href="#r14">[14,</a> <a class="cite" href="#r15">15]</a>; Bobadilla-Suarez (2026) condition <span class="m">P</span> &amp; recursive observer <a class="cite" href="#r41">[41]</a>.</td>
+        <td>Common-input masking and physical unity conditions have precedents. Complementary to [41] (which targets above-noise bidirectional agreement and quantization sensitivity), we bound conflict-probe gains to <strong>sparse behavioral observation</strong> and specify ≥3-level calibrated slope tests separating incompatible conflict from compatible diversity.</td>
+      </tr>
+      <tr>
+        <td><strong>B1. Synchrony &amp; drive-difference dynamics</strong></td>
+        <td>Wilson–Cowan (1972), Wong–Wang (2006) <a class="cite" href="#r16">[16,</a> <a class="cite" href="#r17">17]</a>; Teramae &amp; Tanaka (2004) common-noise synchrony <a class="cite" href="#r18">[18]</a>; Pecora &amp; Carroll (1998) master stability <a class="cite" href="#r19">[19]</a>; Mancilla et al. (2007), Lowet et al. (2015, 2017) <a class="cite" href="#r20">[20,</a> <a class="cite" href="#r21">21,</a> <a class="cite" href="#r43">43]</a>; Pham et al. (2009) stochastic contraction <a class="cite" href="#r22">[22]</a>; Bolhasani et al. (2017, <em>Phys. Rev. E</em>) time-shifted common input <a class="cite" href="#r23">[23]</a>; Lautenbacher et al. (2024) FitzHugh–Nagumo Theorem 3 <a class="cite" href="#r24">[24]</a>.</td>
+        <td>For <span class="m">r</span>=<span class="m">D</span>=<span class="m">σ</span>=<span class="m">I</span><sub>0</sub>=0, rescaling <span class="m">κ</span>=√(<span class="m">cτ</span><sub>m</sub>/<span class="m">τ</span><sub>a</sub>), <span class="m">s</span>=<span class="m">κt</span>/<span class="m">τ</span><sub>m</sub>, <span class="m">z</span><sub>1</sub>=<span class="m">u</span>, <span class="m">z</span><sub>2</sub>=<span class="m">ca</span>/<span class="m">κ</span> recovers [24] Theorem 3 (<span class="m">B</span>&gt;0.62). We add exact 2 ms delayed stability with adaptation, matched linear controls, and sparse-sampling ROC-AUC.</td>
+      </tr>
+      <tr>
+        <td><strong>T4/D1. Online takeover, STDP &amp; replay</strong></td>
+        <td>Moravec (1977), Chalmers (2012), Wiley &amp; Koene (2015) <a class="cite" href="#r25">[25–27]</a>; Bi &amp; Poo (1998), Gütig et al. (2003) multiplicative STDP <a class="cite" href="#r28">[28,</a> <a class="cite" href="#r29">29]</a>; Hogri et al. (2015), Buccelli et al. (2019) <a class="cite" href="#r30">[30,</a> <a class="cite" href="#r31">31]</a>; Zaaimi et al. (2023), Grennan et al. (2025) <a class="cite" href="#r32">[32,</a> <a class="cite" href="#r33">33]</a>; Neukart (2026, <em>BioSystems</em> 269), Pacheco Alvaro (2026a, 2026b) <a class="cite" href="#r34">[34–36]</a>.</td>
+        <td>Silencing, replay, delay, and kick designs have close neighbors. Here we quantitatively compare pair-based STDP, norm-matched frozen weights, and 20 ms spike-count covariance readouts under hidden polarities, plus unseen plant-kick recovery vs. aligned replay.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== SECTION 2 ==================== -->
+<h1>2. Working Propositions and Layered Evidential Scope (T1–T4)</h1>
+
+<div class="table-wrap">
+  <div class="table-caption">Table 2. ICET hypotheses and the evidence available for each</div>
+  <table>
+    <thead>
+      <tr>
+        <th style="width:6%;">ID</th>
+        <th style="width:19%;">Proposition</th>
+        <th style="width:51%;">Scoped Formulation (Observation Conditions &amp; Failure Boundaries)</th>
+        <th style="width:24%;">Stage 1 Coverage Here</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>T1</strong></td>
+        <td><strong>Causal organization &amp; substrate</strong> (Premise)</td>
+        <td>Consciousness is hypothesized to emerge from fine-grained closed-loop causal organization; testing cross-substrate equivalence requires pre-specifying preserved states, allowed interventions, temporal resolution, and error tolerances.</td>
+        <td><strong>Not tested</strong> (awaits future biological &amp; human experiments)</td>
+      </tr>
+      <tr>
+        <td><strong>T2</strong></td>
+        <td><strong><span class="m">B</span><sub>int</sub> × <span class="m">D</span><sub>ext</sub> × <span class="m">η</span> coordination</strong></td>
+        <td>Internal effective coupling, external informational divergence, and endogenous noise jointly shape a distributed system's coordination boundary. Stage 1 focuses on <span class="m">B</span> × <span class="m">D</span> under fixed noise plus zero-conflict noise sweeps; full three-way <span class="m">B</span> × <span class="m">D</span> × <span class="m">σ</span> factorials remain future work.</td>
+        <td>Model-level <span class="m">B</span> × <span class="m">D</span> sweeps, <span class="m">D</span>=0 noise sweeps, and matched linear control (H1)</td>
+      </tr>
+      <tr>
+        <td><strong>T3</strong></td>
+        <td><strong>Conflict identification under sparse sampling</strong></td>
+        <td>Under bounded tasks, SNR, and <strong>sparse behavioral observation</strong>, injecting graded <strong>mutually incompatible inputs</strong> targeting the same object/attribute (distinct from compatible feature diversity) improves discrimination of internal effective coupling; gains depend on sampling density, coupling spacing, and dynamics.</td>
+        <td>Zero-noise identical-history check &amp; 1,000-pair binary action-sign ROC-AUC</td>
+      </tr>
+      <tr>
+        <td><strong>T4</strong></td>
+        <td><strong>Online closed-loop takeover</strong> (Candidate)</td>
+        <td>Continuous online interaction, aligned readout mapping, and low feedback delay are functional requirements for maintaining tracking and unseen-disturbance recovery after local module silencing; gradual node-by-node substitution and subject identity require separate tests and criteria.</td>
+        <td>Whole-module silencing in spiking LIF network, readout controls &amp; kick recovery (H2)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- ==================== SECTION 3 ==================== -->
+<h1>3. Dual-Module Delayed Adaptive Decision Model and Stability Analysis</h1>
+
+<p>Drawing on simplified bistable cortical decision dynamics <a class="cite" href="#r16">[16,</a> <a class="cite" href="#r17">17]</a>, Experiment B1 represents two modules <span class="m">i</span> ∈ {1, 2} whose decision states <span class="m">u</span><sub><span class="m">i</span></sub> encode binary choices by sign, coupled to slow adaptation variables <span class="m">a</span><sub><span class="m">i</span></sub>. For <span class="m">i</span> ≠ <span class="m">j</span>, the stochastic delay differential equations (discretization and initialization detailed in Appendix B) are:</p>
+
+<div class="eq-row">
+  <div class="eq-main">
+    <span class="m">τ</span><sub><span class="m">m</span></sub> <span class="m">du</span><sub><span class="m">i</span></sub> = [−<span class="m">u</span><sub><span class="m">i</span></sub> + <span class="m">α</span> tanh(<span class="m">βu</span><sub><span class="m">i</span></sub>) − <span class="m">ca</span><sub><span class="m">i</span></sub> + <span class="m">I</span><sub><span class="m">i</span></sub>(<span class="m">t</span>) + <span class="m">B</span>(<span class="m">u</span><sub><span class="m">j</span></sub>(<span class="m">t</span> − <span class="m">r</span>) − <span class="m">u</span><sub><span class="m">i</span></sub>)] <span class="m">dt</span> + <span class="m">σ</span>√<span class="m">τ</span><sub><span class="m">m</span></sub> <span class="m">dW</span><sub><span class="m">i</span></sub>
+  </div>
+  <div class="eq-tag">(1)</div>
+</div>
+
+<div class="eq-row">
+  <div class="eq-main">
+    <span class="m">τ</span><sub><span class="m">a</span></sub> <span class="m">da</span><sub><span class="m">i</span></sub> = (<span class="m">u</span><sub><span class="m">i</span></sub> − <span class="m">a</span><sub><span class="m">i</span></sub>) <span class="m">dt</span>, &nbsp;&nbsp;&nbsp;&nbsp;
+    <span class="m">I</span><sub>1,2</sub>(<span class="m">t</span>) = <span class="m">I</span><sub>0</sub>(<span class="m">t</span>) ± <span class="m">D</span> <span class="m">q</span>(<span class="m">t</span>)
+  </div>
+  <div class="eq-tag">(2)</div>
+</div>
+
+<p class="noindent">where <span class="m">W</span><sub>1</sub>, <span class="m">W</span><sub>2</sub> are independent standard Brownian motions; default parameters (in seconds) are <span class="m">τ</span><sub><span class="m">m</span></sub> = 0.020, <span class="m">τ</span><sub><span class="m">a</span></sub> = 0.400, <span class="m">c</span> = 0.28, <span class="m">α</span> = 1.6, <span class="m">β</span> = 1.4, <span class="m">r</span> = 0.002, <span class="m">σ</span> = 0.14; <span class="m">I</span><sub>0</sub>(<span class="m">t</span>) = 0.65 sin(2π·1.25<span class="m">t</span>), and <span class="m">q</span>(<span class="m">t</span>) = 0.90 sgn[cos(2π·0.625<span class="m">t</span> + 0.3)]. Define transverse differences <span class="m">x</span> = <span class="m">u</span><sub>1</sub> − <span class="m">u</span><sub>2</sub> and <span class="m">y</span> = <span class="m">a</span><sub>1</sub> − <span class="m">a</span><sub>2</sub>. Linearizing transversely about the unforced origin (<span class="m">I</span><sub>0</sub> ≡ <span class="m">D</span> ≡ <span class="m">σ</span> ≡ 0, <span class="m">h</span><sub>0</sub> = <span class="m">αβ</span> − 1 = 1.24) <a class="cite" href="#r19">[19]</a> yields the characteristic equation [<span class="m">τ</span><sub><span class="m">m</span></sub><span class="m">s</span> − <span class="m">h</span><sub>0</sub> + <span class="m">B</span> + <span class="m">B</span> exp(−<span class="m">rs</span>)](1 + <span class="m">τ</span><sub><span class="m">a</span></sub><span class="m">s</span>) + <span class="m">c</span> = 0 (Eq. 3). Because the common mode has a positive real root at the origin (<span class="m">c</span> − <span class="m">h</span><sub>0</sub> = −0.96 &lt; 0), Proposition 1 strictly concerns <strong>transverse linear stability at the unforced origin</strong>.</p>
+
+<div class="prop-box">
+  <p><strong>Proposition 1 (Exact 2 ms delayed transverse stability boundary at the unforced origin; full proof in Appendix C):</strong> Under default parameters with <span class="m">r</span> = 2 ms and 0 ≤ <span class="m">B</span> ≤ 1.5, the transverse linearized system at the unforced origin is exponentially stable if and only if <span class="m">B</span> &gt; <span class="m">B</span><sup>*</sup> ≈ <strong>0.59650972</strong> (critical imaginary pair ±<span class="m">iω</span>, <span class="m">ω</span> ≈ 5.56509 rad/s, residual norm 6.94×10<sup>−17</sup>). The discrete explicit-Euler augmented spectral radius crosses 1 at <span class="m">B</span> = 0.596812, 0.596661, and 0.596585 for Δ<span class="m">t</span> = 1, 0.5, and 0.25 ms, halving error on each step refinement (ratios 2.0026 and 2.0013, confirming first-order convergence).</p>
+  <p><strong>Proposition 2 (Zero-delay global synchrony condition and forced mean-square error bound):</strong> Let <span class="m">r</span> = 0 with <span class="m">α</span>, <span class="m">β</span>, <span class="m">c</span> &gt; 0, <span class="m">D</span> ≥ 0, <span class="m">T</span> &gt; 0, finite second moments at <span class="m">t</span> = 0, and <span class="m">μ</span> = 1 + 2<span class="m">B</span> − <span class="m">αβ</span> &gt; 0 (default <span class="m">B</span> &gt; 0.620). Taking <span class="m">V</span> = (<span class="m">τ</span><sub><span class="m">m</span></sub><span class="m">x</span>² + <span class="m">cτ</span><sub><span class="m">a</span></sub><span class="m">y</span>²)/2, Itô's formula and Cauchy–Schwarz give <span class="m">Q</span> = (<span class="m">T</span><sup>−1</sup>∫<sub>0</sub><sup><span class="m">T</span></sup>E[<span class="m">x</span>²]<span class="m">dt</span>)<sup>1/2</sup> ≤ {<span class="m">DA</span> + √[<span class="m">D</span>²<span class="m">A</span>² + <span class="m">μ</span>(<span class="m">σ</span>² + E[<span class="m">V</span>(0)]/<span class="m">T</span>)]}/<span class="m">μ</span> (Eq. 4, <span class="m">A</span> = sup|<span class="m">q</span>| = 0.9); when <span class="m">D</span> = <span class="m">σ</span> = 0, both modules synchronize exponentially from arbitrary finite initial states.</p>
+</div>
+
+<p class="noindent">Three model-specific constants apply to distinct regimes: <strong>0.620</strong> is the zero-delay frozen-adaptation and global synchrony sufficient bound; <strong>0.595</strong> is the zero-delay adaptive local transverse boundary; <strong>0.59651</strong> is the 2 ms delayed adaptive local transverse boundary. Below, <span class="m">R</span> = 0.70 serves purely as an arbitrary readout criterion, not an experiential threshold.</p>
+
+<!-- ==================== SECTION 4 ==================== -->
+<h1>4. Experiment B1: Input Conflict, Unilateral Checks, Linear Control, and Sparse-Observation ROC-AUC (H1)</h1>
+
+<p>After a 0.2 s warm-up, we compute synchrony <span class="m">R</span> = exp{−1.35·RMS(<span class="m">x</span>)/[RMS(<span class="m">u</span><sub>1</sub>) + RMS(<span class="m">u</span><sub>2</sub>)]} (defined as 1 when both traces vanish; lower bound ≈ 0.259) and opposite-sign fraction <span class="m">P</span><sub>split</sub> (exact zeros separated). Figure 1 displays the forced 25 × 25 phase response (trial-mean directional growth rates across the entire grid lie between −6.24 and −2.49 s<sup>−1</sup>, confirming that high conflict divergence coexists with negative directional growth under strong periodic forcing).</p>
+
+<div class="figure-wrap">
+  <img src="figures/fig1_phase_diagram.png" alt="Figure 1: Forced response phase diagram">
+  <div class="figure-caption"><strong>Figure 1. Forced response of the dual-module delayed decision model (25 × 25 grid × 16 trials of 2 s, <span class="m">σ</span> = 0.14).</strong> (A) Mean synchrony <span class="m">R</span>; dashed contour marks <span class="m">R</span> = 0.70. (B) Opposite-sign time fraction <span class="m">P</span><sub>split</sub>; solid contour marks zero mean frozen transverse slope inside crossing window |<span class="m">ū</span>| &lt; 0.6 (window sensitivity reported in Appendix B).</div>
+</div>
+
+<p>Using 30 matched noise/initial-state draws across four <span class="m">B</span> values and 23 conflict levels <span class="m">D</span> ∈ [0, 1.10] (2.2 s; Figure 2 and Table 3), raising <span class="m">D</span> from 0 to 0.35 widens the strongly coupled (<span class="m">B</span>=1.2) minus disconnected (<span class="m">B</span>=0) mean synchrony gap by <strong>0.4564</strong> (95% <span class="m">t</span>-CI [0.4374, 0.4755]). Removing only the tanh term (<span class="m">α</span>=0) yields a matched linear control whose gap likewise widens by <strong>0.2022</strong> ([0.1989, 0.2054]) with right-shifting <span class="m">D</span><sub>0.70</sub> crossings (shifting the criterion to <span class="m">R</span>=0.80 moves the nonlinear <span class="m">B</span>=0 crossing from 0.092 to 0.041 and brings <span class="m">B</span>=1.2 inside scan at 0.882). Two strict identification boundaries follow:</p>
+
+<ol>
+  <li><strong>First unilateral kick verifies signal transmission identically in both models; Δ<span class="m">K</span> and H3 separate them:</strong> Adding +0.05 to <span class="m">u</span><sub>1</sub> at 350 ms first reaches Module 2 at 353 ms while Module 2's own state still matches baseline, so the first response <span class="m">B</span>·0.05·Δ<span class="m">t</span>/<span class="m">τ</span><sub><span class="m">m</span></sub> is independent of <span class="m">α</span>: both nonlinear (<span class="m">α</span>=1.6) and linear (<span class="m">α</span>=0) models produce exact responses 0, 0.000625, 0.001550, and 0.003000 across the four <span class="m">B</span> levels (max abs error &lt; 1.7×10<sup>−16</sup> and &lt; 4.3×10<sup>−17</sup>, respectively; zero throughout for <span class="m">B</span>=0). Genuine separation between the two models arises in baseline-subtracted unit conflict response <span class="m">K</span>(<span class="m">D</span>) = RMS<sub><span class="m">t</span></sub>[<span class="m">x</span><sub><span class="m">D</span></sub>(<span class="m">t</span>)−<span class="m">x</span><sub>0</sub>(<span class="m">t</span>)]/<span class="m">D</span>: the linear model obeys exact superposition Δ<span class="m">K</span> = <span class="m">K</span>(0.35)−<span class="m">K</span>(0.05) ≡ 0 (trace gap &lt; 1.6×10<sup>−14</sup>), whereas the nonlinear model exhibits consistent amplitude compression Δ<span class="m">K</span> &lt; 0 across all four <span class="m">B</span> values (Table 3).</li>
+  <li><strong>Binary action-sign observer ROC-AUC across sampling densities (Table 4, 1,000 paired trials):</strong> Comparing <span class="m">B</span>=0 vs. 1.2 at default noise <span class="m">σ</span>=0.14 when an observer sees only binary action signs sampled without replacement at <span class="m">k</span> random timepoints (ranking by mismatch fraction; 5,000 paired bootstrap resamples), zero-conflict discrimination is poor under sparse sampling (<span class="m">k</span>=1: AUC 0.5260; <span class="m">k</span>=5: 0.5986) and surges under <span class="m">D</span>=0.35 to <strong>0.8460</strong> (+0.3200) and <strong>0.9953</strong> (+0.3967). Under dense sampling (<span class="m">k</span>=2,000), however, the nonlinear model already approaches ceiling at <span class="m">D</span>=0 (AUC = 0.9999). With identical initial histories and no noise, synchrony at <i>D</i> = 0.35 was 0.302 for <i>B</i> = 0 and 0.912 for <i>B</i> = 1.2. The gain from conflict depends on sampling density and model dynamics. In the linear control, even dense sampling yielded an AUC gain of 0.0657 (Table 4).</li>
+</ol>
+
+<div class="table-wrap">
+  <div class="table-caption">Table 3. Experiment B1 paired statistics for the nonlinear model (<span class="m">α</span> = 1.6) and matched linear control (<span class="m">α</span> = 0) (<span class="m">n</span> = 30, 23 points in [0, 1.10])</div>
+  <table class="num">
+    <thead>
+      <tr>
+        <th style="width:6%;"><span class="m">B</span></th>
+        <th style="width:13%;"><span class="m">R</span> (<span class="m">D</span>=0)</th>
+        <th style="width:13%;"><span class="m">R</span> (<span class="m">D</span>=0.35)</th>
+        <th style="width:9%;"><span class="m">P</span> (0.35)</th>
+        <th style="width:13%;">NL <span class="m">D</span><sub>0.70</sub></th>
+        <th style="width:10%;">Lin <span class="m">D</span><sub>0.70</sub></th>
+        <th style="width:9%;">Lin <span class="m">K</span></th>
+        <th style="width:27%;">Nonlinear Δ<span class="m">K</span> [95% CI]</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>0.00</strong></td>
+        <td>0.847 ± 0.033</td>
+        <td>0.333 ± 0.037</td>
+        <td>72.91%</td>
+        <td>0.092</td>
+        <td>0.122</td>
+        <td>1.6536</td>
+        <td>−1.1026 [−1.6884, −0.5168]</td>
+      </tr>
+      <tr>
+        <td><strong>0.25</strong></td>
+        <td>0.928 ± 0.011</td>
+        <td>0.726 ± 0.010</td>
+        <td>11.52%</td>
+        <td>0.403</td>
+        <td>0.190</td>
+        <td>1.1339</td>
+        <td>−0.4449 [−0.5019, −0.3879]</td>
+      </tr>
+      <tr>
+        <td><strong>0.62</strong></td>
+        <td>0.952 ± 0.004</td>
+        <td>0.845 ± 0.005</td>
+        <td>5.46%</td>
+        <td>0.868</td>
+        <td>0.291</td>
+        <td>0.7740</td>
+        <td>−0.0482 [−0.0567, −0.0398]</td>
+      </tr>
+      <tr>
+        <td><strong>1.20</strong></td>
+        <td>0.962 ± 0.002</td>
+        <td>0.905 ± 0.003</td>
+        <td>2.82%</td>
+        <td>&gt;1.10 (unreached)</td>
+        <td>0.446</td>
+        <td>0.5169</td>
+        <td>−0.0036 [−0.0042, −0.0029]</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="table-wrap">
+  <div class="table-caption">Table 4. Coupling discrimination ROC-AUC for an observer seeing only binary action signs (<span class="m">B</span>=0 vs. 1.2, <span class="m">σ</span>=0.14, 1,000 paired trials, 5,000 bootstrap resamples)</div>
+  <table class="num">
+    <thead>
+      <tr>
+        <th style="width:18%;">Sampled points <span class="m">k</span></th>
+        <th style="width:15%;">NL AUC (<span class="m">D</span>=0)</th>
+        <th style="width:16%;">NL AUC (<span class="m">D</span>=0.35)</th>
+        <th style="width:27%;">NL AUC gain [95% CI]</th>
+        <th style="width:24%;">Linear control gain [95% CI]</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>1</strong></td>
+        <td>0.5260</td>
+        <td>0.8460</td>
+        <td><strong>+0.3200</strong> [0.3030, 0.3365]</td>
+        <td>+0.0815 [0.0685, 0.0950]</td>
+      </tr>
+      <tr>
+        <td><strong>5</strong></td>
+        <td>0.5986</td>
+        <td>0.9953</td>
+        <td><strong>+0.3967</strong> [0.3828, 0.4104]</td>
+        <td>+0.2293 [0.2103, 0.2481]</td>
+      </tr>
+      <tr>
+        <td><strong>20</strong></td>
+        <td>0.7606</td>
+        <td>1.0000</td>
+        <td><strong>+0.2394</strong> [0.2224, 0.2569]</td>
+        <td>+0.3263 [0.3105, 0.3419]</td>
+      </tr>
+      <tr>
+        <td><strong>100</strong></td>
+        <td>0.9419</td>
+        <td>1.0000</td>
+        <td>+0.0581 [0.0490, 0.0679]</td>
+        <td>+0.2500 [0.2358, 0.2635]</td>
+      </tr>
+      <tr>
+        <td><strong>2,000 (full window)</strong></td>
+        <td>0.9999</td>
+        <td>1.0000</td>
+        <td>+0.0001 [0.0000, 0.0002]</td>
+        <td>+0.0657 [0.0568, 0.0743]</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<div class="figure-wrap">
+  <img src="figures/fig2_lockstep_and_noise.png" alt="Figure 2: Conflict and noise sweeps">
+  <div class="figure-caption"><strong>Figure 2. Differential input probe and common-input noise sweep (<span class="m">n</span> = 30; shaded bands/error bars denote pointwise 95% <span class="m">t</span>-intervals).</strong> (A) Mean synchrony <span class="m">R</span> versus conflict amplitude <span class="m">D</span>; stronger coupling shifts curves rightward. (B) Independent noise sweep at fixed <span class="m">D</span> = 0 (independent initial conditions).</div>
+</div>
+
+<!-- ==================== SECTION 5 ==================== -->
+<h1>5. Experiment D1: Hidden-Polarity Spiking Readout Alignment, Delay Degradation, and Replay Perturbation Controls (H2)</h1>
+
+<p>Modules A and B each contain <span class="m">N</span> = 200 software LIF neurons (Δ<span class="m">t</span> = 1 ms, <span class="m">v</span>(0) ~ <span class="m">U</span>(0, 0.5), <span class="m">s</span>(0) = 0; each step computes readouts first, then updates <span class="m">v</span> ← <span class="m">v</span> + (Δ<span class="m">t</span>/15 ms)(<span class="m">I</span>−<span class="m">v</span>), <span class="m">s</span> ← <span class="m">s</span> − (Δ<span class="m">t</span>/8 ms)<span class="m">s</span> + 0.28 sp, firing at threshold 1 with reset to 0). The target trajectory is <span class="m">f</span>(<span class="m">t</span>) = 0.80 sin(2π·1.5<span class="m">t</span>) + 0.30 cos(2π·3.1<span class="m">t</span>), tracking error <span class="m">e</span> = <span class="m">f</span> − <span class="m">Y</span>, and plant <span class="m">τ</span><sub>p</sub><span class="m">Ẏ</span> = −<span class="m">Y</span> + 0.14<span class="m">k</span><sub>fb</sub><span class="m">u</span> (<span class="m">τ</span><sub>p</sub> = 28 ms, <span class="m">k</span><sub>fb</sub> = 24<span class="m">g</span>, <span class="m">g</span> ~ <span class="m">N</span>(1, 0.035²), <span class="m">Y</span> clipped to [−2.5, 2.5]). Module A has known polarity <span class="m">p</span><sub>A</sub> (+1 for first 100, −1 for remaining 100), whereas Module B receives an independent per-seed random permutation <span class="m">p</span><sub>B</sub> = perm(<span class="m">p</span><sub>A</sub>) hidden from the decoder.</p>
+
+<p>During co-adaptation [0, 1.0 s) (per-path delay ℓ = 2 ms), the 200×200 weight matrix <span class="m">W</span><sub>BA</sub> initialized in <span class="m">U</span>(0.008, 0.012) (clipped to [0, 0.045]) evolves under multiplicative pair-based STDP inspired by Bi &amp; Poo (1998) <a class="cite" href="#r28">[28]</a> and formulated as Gütig et al.'s (2003) linear weight-dependent rule (<span class="m">μ</span>=1) <a class="cite" href="#r29">[29]</a> (<span class="m">τ</span><sub>+</sub>=<span class="m">τ</span><sub>−</sub>=20 ms, <span class="m">A</span><sub>+</sub>=0.016, <span class="m">A</span><sub>−</sub>=0.017; same-bin zero-lag pairs omitted). Module B's readout is defined by linear projection <span class="m">w</span><sub>read</sub> = (<span class="m">W</span><sub>BA</sub><span class="m">p</span><sub>A</sub>)/(<span class="m">N</span>·0.00095) (Eq. 5), with <span class="m">r</span><sub>A</sub> = (3.8/<span class="m">N</span>)(<span class="m">s</span><sub>A</sub>·<span class="m">p</span><sub>A</sub>) and <span class="m">r</span><sub>B</sub> = (3.8/<span class="m">N</span>)(<span class="m">s</span><sub>B</sub>·<span class="m">w</span><sub>read</sub>). Co-adaptation currents are <span class="m">I</span><sub>A</sub> = 1.06 + 0.55<span class="m">p</span><sub>A</sub> tanh(1.6<span class="m">e</span>) + 0.25<span class="m">ξ</span><sub>A</sub> and <span class="m">I</span><sub>B</sub> = 1.06 + <span class="m">p</span><sub>B</sub><span class="m">ζ</span> + 0.9<span class="m">W</span><sub>BA</sub>sp<sub>A</sub>(<span class="m">t</span>−ℓ) + 0.22<span class="m">ξ</span><sub>B</sub> (<span class="m">ζ</span> = 0.50 tanh[1.6<span class="m">e</span>(<span class="m">t</span>−ℓ)]), with <span class="m">u</span> = 0.58[<span class="m">r</span><sub>A</sub>+<span class="m">r</span><sub>B</sub>(<span class="m">t</span>−ℓ)]. During silencing [1.0, 2.5 s), Module A receives −2.5 + 0.08<span class="m">ξ</span><sub>A</sub> (zero spikes across all silenced arms), A→B synapses are severed, only the closed-loop arms retain live delayed error feedback to Module B, and <span class="m">u</span> = <span class="m">r</span><sub>B</sub>(<span class="m">t</span>−ℓ); performance over [1.15, 2.50 s) is <span class="m">C</span> = 0.5 max(0, <span class="m">ρ</span>) + 0.5 exp[−RMSE/RMS(<span class="m">f</span>)]. Replay uses a drive recorded without the perturbation. The sham condition shifts this drive circularly by 750 ms. Following closed-loop/replay protocols <a class="cite" href="#r32">[32,</a> <a class="cite" href="#r33">33,</a> <a class="cite" href="#r36">36]</a>, Tables 5 and 6 report nine unperturbed and two unseen-kick conditions:</p>
+
+<div class="table-wrap">
+  <div class="table-caption">Table 5. Experiment D1 unperturbed paired controls (<span class="m">n</span> = 24; explicitly separating per-element RMS and Euclidean L2 readout norms)</div>
+  <table class="num">
+    <thead>
+      <tr>
+        <th style="width:20%;">Condition</th>
+        <th style="width:13%;">Score <span class="m">C</span> ± SD</th>
+        <th style="width:7%;">RMSE</th>
+        <th style="width:7%;"><span class="m">ρ</span></th>
+        <th style="width:17%;">Cosine / RMS (L2)</th>
+        <th style="width:14%;">B rate / drive MS</th>
+        <th style="width:22%;">Paired diff vs. 2 ms STDP [95% CI]</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Intact A reference</strong></td>
+        <td>0.8636 ± 0.0042</td>
+        <td>0.1912</td>
+        <td>0.9935</td>
+        <td>−0.003 / 0.086 (1.22)</td>
+        <td>24.35 Hz / 0</td>
+        <td>Separate control pathway</td>
+      </tr>
+      <tr>
+        <td><strong>2 ms STDP closed-loop</strong></td>
+        <td><strong>0.8138 ± 0.0031</strong></td>
+        <td>0.2675</td>
+        <td>0.9791</td>
+        <td>+0.916 / 1.117 (15.79)</td>
+        <td>23.926 Hz / 0.03825</td>
+        <td>Reference (same/cross ratio 1.151)</td>
+      </tr>
+      <tr>
+        <td><strong>18 ms STDP closed-loop</strong></td>
+        <td>0.6870 ± 0.0073</td>
+        <td>0.3716</td>
+        <td>0.8262</td>
+        <td>+0.916 / 1.117 (15.79)</td>
+        <td>24.601 Hz / 0.06502</td>
+        <td>STDP − arm: <strong>+0.1267</strong> [0.1234, 0.1301]</td>
+      </tr>
+      <tr>
+        <td><strong>Aligned replay (no kick)</strong></td>
+        <td>0.8138 ± 0.0031</td>
+        <td>0.2675</td>
+        <td>0.9791</td>
+        <td>+0.916 / 1.117 (15.79)</td>
+        <td>23.926 Hz / 0.03825</td>
+        <td>STDP − arm: 0.0000 [0, 0]</td>
+      </tr>
+      <tr>
+        <td><strong>750 ms time-shifted sham</strong></td>
+        <td>0.5006 ± 0.0037</td>
+        <td>0.5228</td>
+        <td>0.5724</td>
+        <td>+0.916 / 1.117 (15.79)</td>
+        <td>23.876 Hz / 0.03825¹</td>
+        <td>STDP − arm: <strong>+0.3132</strong> [0.3114, 0.3149]</td>
+      </tr>
+      <tr>
+        <td><strong>Frozen W (unlearned)</strong></td>
+        <td>0.3856 ± 0.2255</td>
+        <td>0.6177</td>
+        <td>−0.0683</td>
+        <td>−0.003 / 0.086 (1.22)</td>
+        <td>26.491 Hz / 0.11441</td>
+        <td>STDP − arm: <strong>+0.4282</strong> [0.3332, 0.5232]</td>
+      </tr>
+      <tr>
+        <td><strong>Frozen W + norm-matched</strong></td>
+        <td>0.3867 ± 0.2443</td>
+        <td>0.6265</td>
+        <td>−0.0605</td>
+        <td>−0.003 / 1.117 (15.79)</td>
+        <td>26.594 Hz / 0.11517</td>
+        <td>STDP − arm: <strong>+0.4271</strong> [0.3241, 0.5300]</td>
+      </tr>
+      <tr>
+        <td><strong>20 ms rate covariance</strong></td>
+        <td><strong>0.8556 ± 0.0045</strong></td>
+        <td>0.2018</td>
+        <td>0.9900</td>
+        <td>+0.996 / 1.000 (14.14)</td>
+        <td>22.562 Hz / 0.02474</td>
+        <td>Arm − STDP: <strong>+0.0419</strong> [0.0395, 0.0442]</td>
+      </tr>
+      <tr>
+        <td><strong>20 ms rate sign readout</strong></td>
+        <td><strong>0.8545 ± 0.0039</strong></td>
+        <td>0.2034</td>
+        <td>0.9896</td>
+        <td>+1.000 / 1.000 (14.14)</td>
+        <td>22.689 Hz / 0.02537</td>
+        <td>Arm − STDP: <strong>+0.0407</strong> [0.0384, 0.0430]</td>
+      </tr>
+    </tbody>
+  </table>
+  <div style="font-family:'Segoe UI',Arial,sans-serif;font-size:6.9pt;color:#475569;margin-top:2pt;">¹ Circular shift within test window (code check tolerance 10⁻¹⁴; observed max drive mean-square difference 6.94×10⁻¹⁸). Bottom two rows project centered 20 ms binned spike-count covariance Q = X<sub>B</sub><sup>T</sup>X<sub>A</sub> (50 bins during frozen co-adaptation) onto p<sub>A</sub>, normalized to unit per-element RMS = 1.0 (or its sign ±1), ignoring fine intra-bin spike order.</div>
+</div>
+
+<div class="table-wrap">
+  <div class="table-caption">Table 6. Unseen plant disturbance recovery (<span class="m">Y</span> kicked by +0.50 at <span class="m">t</span> = 1.60 s; full 300 ms window [1.60, 1.90 s), <span class="m">n</span> = 24)</div>
+  <table class="num">
+    <thead>
+      <tr>
+        <th style="width:22%;">Perturbed Condition</th>
+        <th style="width:16%;">Full Score <span class="m">C</span> ± SD</th>
+        <th style="width:26%;">300 ms Deviation RMS [95% CI]</th>
+        <th style="width:36%;">Paired Comparison &amp; Mechanism</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>STDP 2 ms closed-loop</strong></td>
+        <td>0.8090 ± 0.0034</td>
+        <td><strong>0.09954</strong> [0.09774, 0.10134]</td>
+        <td class="wrap">Replay minus closed-loop paired diff <strong>+0.00945 [0.00765, 0.01125]</strong>; live error feedback actively suppresses deviation (Fig. 3B shows 0–150 ms).</td>
+      </tr>
+      <tr>
+        <td><strong>Aligned replay (kicked)</strong></td>
+        <td>0.8061 ± 0.0033</td>
+        <td>0.10899 (RMS of 0.5(27/28)<sup><i>j</i></sup> for <i>j</i> = 0,…,299)</td>
+        <td class="wrap">Matches closed-loop exactly without kicks, but decays passively at the plant time constant after an unseen disturbance.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<p><strong>Scoped conclusion on STDP and synaptic structure:</strong> Table 5 establishes two balanced findings: (1) pair-based STDP spontaneously aligns the readout projection with hidden polarities (cosine +0.916, score 0.8138), whereas matching the RMS/L2 norm of an unlearned random readout (1.117 / 15.79) fails to recover tracking (0.3867); (2) two offline rate-covariance comparators discarding intra-20 ms spike order also align polarity (+0.996 and +1.000) and achieve higher 2 ms tracking scores (0.8556 and 0.8545). Moreover, Eq. (5) has a 39,800-dimensional nullspace, and Module B retains an external error pathway during silencing. Hence, <strong>this task demonstrates readout directional alignment, delay sensitivity, and live disturbance suppression—not uniqueness of fine spike timing or a singular synaptic architecture</strong>.</p>
+
+<div class="figure-wrap">
+  <img src="figures/fig3_d1_spiking_silencing.png" alt="Figure 3: Delay sweep, 2 ms readout controls, and kick recovery">
+  <div class="figure-caption"><strong>Figure 3. Experiment D1 delay sweep, 2 ms readout controls, and unseen kick recovery (<span class="m">n</span> = 24; 95% <span class="m">t</span>-intervals).</strong> (A) STDP closed-loop score declines monotonically from 1 to 30 ms (0.8193 → 0.5037); single-delay comparators measured only at 2 ms—norm-matched frozen readout (red square, 0.387) and 20 ms rate covariance (teal triangle, 0.856)—are plotted strictly as single points. (B) Output deviation over 0–150 ms after the +0.50 kick at 1.60 s.</div>
+</div>
+
+<!-- ==================== SECTION 6 ==================== -->
+<h1>6. Pre-Registrable Human Experience-Report Prediction</h1>
+
+<p>The simulations address synchronization, coupling identification and feedback control. To test a prediction about reported experience, we propose the following logistic model for a future independent human study. No human data were collected and this protocol has not been preregistered.</p>
+
+<div class="eq-row">
+  <div class="eq-main">
+    logit <span class="m">U</span> = <span class="m">θ</span><sub>0</sub> + <span class="m">θ</span><sub>1</sub> <span class="m">d</span> + <span class="m">θ</span><sub>2</sub> <span class="m">b</span> + <span class="m">θ</span><sub>3</sub> (<span class="m">b</span> × <span class="m">d</span>) + <span class="m">γ</span><sup>T</sup> <span class="m">Z</span>
+  </div>
+  <div class="eq-tag">(6)</div>
+</div>
+
+<p class="noindent">where <span class="m">U</span> is the probability of reporting a single coherent experience within a defined window; <span class="m">b</span> is independently calibrated from contralateral responses to unilateral stimulation in a separate calibration task with reported test–retest reliability (avoiding circularity; cf. interhemispheric bistable perception and connectivity perturbation paradigms <a class="cite" href="#r12">[12,</a> <a class="cite" href="#r13">13]</a>); <span class="m">d</span> is randomly graded <strong>mutually incompatible input conflict</strong> (requiring both streams to impose incompatible demands on the same object and attribute within a shared timeframe and reference frame, accompanied by a "high feature diversity yet logically compatible" control such as red circle + blue square; <span class="m">b</span> and <span class="m">d</span> centered on training folds only); and <span class="m">Z</span> includes stimulus reliability, causal-inference covariates <a class="cite" href="#r42">[42]</a>, and behavioral performance. Directional predictions are <strong><span class="m">θ</span><sub>1</sub> &lt; 0 and <span class="m">θ</span><sub>3</sub> &gt; 0</strong> (a rightward shift of the 50% threshold alone is insufficient because main effect <span class="m">θ</span><sub>2</sub><span class="m">b</span> shifts thresholds without altering conflict slope).</p>
+
+<p><strong>Competing explanations.</strong> An alternative observer can also predict a positive interaction. Inspired by the competing explanations discussed in <a class="cite" href="#r41">[41]</a>, we construct an illustrative linear model. Let <i>d</i> and <i>b</i> here denote uncentered physical values with <i>d</i> &gt; 0 and 1 + <i>c</i> + 2<i>b</i> &gt; 0. A steady input offset of ±<i>d</i> gives a difference <i>m</i> = 2<i>d</i>/(1 + <i>c</i> + 2<i>b</i>). The mixed derivative of logit <i>U</i> = <i>a</i> − <i>k</i>|<i>m</i>| is 4<i>k</i>/(1 + <i>c</i> + 2<i>b</i>)², positive for <i>k</i> &gt; 0. This sign alone cannot distinguish the mechanisms.</p><p><strong>Proposed safeguards.</strong> The proposed design includes (1) separate ratings of content coherence, simultaneous incompatible contents, confidence, motor accuracy, and explicit subject-count items (separating perceptual binding from subject splitting), reporting results with and without behavioral covariates; (2) tests at <strong>at least three pre-specified levels of <span class="m">b</span></strong> on a locked measurement scale, fitting random participant intercepts and <span class="m">d</span>-slopes, and comparing full response curves on held-out participants via mean log-loss across main-effect-only, linear interaction (Eq. 6), reciprocal-slope linear-coupling, and cue-reliability/report-bias competitors; (3) a minimum meaningful gain <span class="m">δ</span> from independent pilot data (upper CI &lt; <span class="m">δ</span> rejects practical gain; reliably reversed sign falsifies directional prediction; interval straddling <span class="m">δ</span> is inconclusive); and (4) adversarial collaboration to separate data collection from interpretation <a class="cite" href="#r37">[37]</a>. Substantive divergence from condition <span class="m">P</span> <a class="cite" href="#r41">[41]</a> can additionally be tested via channels matched on coarse signal transfer yet differing in sub-threshold quantization dead-zones. Equation (6) does not yet incorporate an explicit noise factor, and zero-retuning cross-task transfer from conflict parameters to closed-loop delay tolerance remains an open empirical question.</p>
+
+<!-- ==================== SECTION 7: APPENDICES A-C ==================== -->
+<h1>7. Appendices A–C: Perturbation Controls, Numerical Methods, and Analytical Proof</h1>
+
+<h2>Appendix A. H3 Perturbation Sensitivity (with Linear Control) and Supplementary 4-Class Benchmark</h2>
+
+<p>Applying an opposite-sign micro-perturbation ±0.05 over [0.35, 0.45 s) in 1.4 s runs defines sensitivity <span class="m">S</span> = |<span class="m">R</span><sub>pert</sub>−<span class="m">R</span><sub>base</sub>|/0.05 (Fig. 4A, 40 pairs/level). In the discovery scan, the weak-coupling mean (<span class="m">B</span>=0.25) peaked at <span class="m">D</span>=0.75 (0.03641 vs. strong 0.01383; the mean was 0.03610 at <span class="m">D</span>=0.60; peak location itself was not independently re-validated). Fixing <span class="m">D</span>=0.75 on a fresh independent seed (<code>20283215</code>, 40 pairs, 10,000 paired bootstrap resamples) alongside the matched linear control (<span class="m">α</span>=0) yielded weak-minus-strong difference <strong>+0.02125</strong> (0.03490 vs. 0.01366, 95% CI [0.01844, 0.02401]) for the nonlinear model, versus an opposite-sign <strong>−0.00661</strong> (0.02327 vs. 0.02988, [−0.00688, −0.00633]) for the linear control (difference-in-differences <strong>+0.02786</strong> [0.02492, 0.03072])—an exploratory finding meriting cross-waveform replication. Figure 4B presents a supplementary 6-16-4 tanh 4-class benchmark (shared teacher, 800 fixed test points, batch 64, lr 0.28, momentum 0.85, budget 320 updates, target 85%, <span class="m">n</span>=20): KL distillation <a class="cite" href="#r38">[38]</a> reached 85% in 20/20 runs whereas REINFORCE <a class="cite" href="#r39">[39]</a> reached it in 9/20 (11 right-censored), with 320-update restricted means 57.45 vs. 299.50 (ratio 5.21, paired bootstrap 95% CI [4.87, 5.60]). Because both feedback informativeness and gradient estimators differ simultaneously, this benchmark is reported strictly as a supplementary engineering comparison, not evidence for consciousness.</p>
+
+<div class="figure-wrap" style="padding:3.5pt 5pt;">
+  <img src="figures/fig4_h3_security_distillation.png" alt="Figure 4: Perturbation scan and 4-class benchmark" style="width:90%;">
+  <div class="figure-caption"><strong>Figure 4. Appendix A perturbation sensitivity scan and supplementary 4-class learning benchmark (95% <span class="m">t</span>-intervals).</strong> (A) Perturbation sensitivity for <span class="m">B</span>=0.25 vs. 1.35 (<span class="m">n</span>=40). (B) Supplementary ML comparison between KL distillation and REINFORCE (<span class="m">n</span>=20).</div>
+</div>
+
+<h2>Appendix B. Discretization, Crossing-Window Sensitivity, and Augmented Directional Growth</h2>
+
+<p>Experiment B1 uses explicit Euler–Maruyama integration at Δ<span class="m">t</span> = 1 ms evaluating <span class="m">u</span> and <span class="m">a</span> at start-of-step; <span class="m">u</span>(0) ~ <span class="m">N</span>(0, 0.05²) independently (identical-state checks set <span class="m">u</span><sub>2</sub>=<span class="m">u</span><sub>1</sub>), constant history for <span class="m">t</span> &lt; 0, and <span class="m">a</span>(0) = 0; warm-up covers 200 steps and summary metrics use end-of-step states from step 201 onward. Augmented delayed tangent vectors [<span class="m">δu</span><sub><span class="m">k</span></sub>, …, <span class="m">δu</span><sub><span class="m">k−d</span></sub>, <span class="m">δa</span><sub><span class="m">k</span></sub>] initialized antisymmetrically are renormalized every 20 ms, at warm-up end, and at final step <a class="cite" href="#r40">[40]</a> (verified within &lt; 10<sup>−5</sup> against twin-trajectory central finite differences). Averaging frozen transverse slope [<span class="m">αβ</span> sech²(<span class="m">βū</span>)−1−2<span class="m">B</span>]/<span class="m">τ</span><sub><span class="m">m</span></sub> per trial within |<span class="m">ū</span>| &lt; <span class="m">w</span> and then across non-empty trials (<span class="m">D</span>=0.20, <span class="m">σ</span>=0.14, 1.8 s, 16 trials/cell, <span class="m">B</span> ∈ [0, 1.30] step 0.05) shifts first zero-crossings across <span class="m">w</span> = 0.4 / 0.6 / 0.8: LowGain (1.4, 1.3; analytic 0.410) → 0.331 / 0.246 / 0.141; Default (1.6, 1.4; 0.620) → 0.508 / 0.381 / 0.241; HighGain (1.8, 1.5; 0.850) → 0.690 / 0.508 / 0.297, confirming window dependence rather than a universal scaling law.</p>
+
+<h2>Appendix C. Complete Proof of Proposition 1 (Transverse Stability at the Unforced Origin)</h2>
+
+<p>Write <span class="m">m</span> = <span class="m">τ</span><sub><span class="m">m</span></sub> = 0.020, <span class="m">a</span> = <span class="m">τ</span><sub><span class="m">a</span></sub> = 0.400, <span class="m">h</span> = <span class="m">h</span><sub>0</sub> = 1.24, <span class="m">c</span> = 0.28, with <span class="m">r</span> ∈ [0, 0.002] and <span class="m">B</span> ∈ [0, 1.5]. The linearized transverse equations are <span class="m">mẋ</span> = (<span class="m">h</span>−<span class="m">B</span>)<span class="m">x</span> − <span class="m">Bx</span>(<span class="m">t</span>−<span class="m">r</span>) − <span class="m">cy</span> and <span class="m">aẏ</span> = <span class="m">x</span> − <span class="m">y</span>. On the closed right half-plane Re(<span class="m">s</span>) ≥ 0, 1+<span class="m">as</span> ≠ 0, so dividing Eq. (3) by 1+<span class="m">as</span> yields <span class="m">F</span>(<span class="m">s</span>) = <span class="m">ms</span> − <span class="m">h</span> + <span class="m">B</span> + <span class="m">B</span> exp(−<span class="m">rs</span>) + <span class="m">c</span>/(1+<span class="m">as</span>). Every root with Re(<span class="m">s</span>) ≥ 0 satisfies |<span class="m">ms</span>| ≤ <span class="m">h</span> + 2<span class="m">B</span> + <span class="m">c</span>, confining right-half-plane roots to a fixed bounded semicircle. Now <span class="m">F</span>(0) = 2<span class="m">B</span> − <span class="m">h</span> + <span class="m">c</span> = 0 iff <span class="m">B</span> = 0.48; for <span class="m">B</span> &lt; 0.48, <span class="m">F</span>(0) &lt; 0 and <span class="m">F</span>(<span class="m">s</span>) → +∞ as <span class="m">s</span> → +∞, forcing a positive real root.</p>
+
+<p>Set <span class="m">s</span> = <span class="m">iω</span> (<span class="m">ω</span> &gt; 0) and define sinc(<span class="m">z</span>) = sin(<span class="m">z</span>)/<span class="m">z</span> with sinc(0) = 1. Dividing Im <span class="m">F</span>(<span class="m">iω</span>) = 0 by <span class="m">ω</span> gives <span class="m">G</span>(<span class="m">ω</span>,<span class="m">B</span>) = <span class="m">m</span> − <span class="m">Br</span> sinc(<span class="m">rω</span>) − <span class="m">ca</span>/(1+<span class="m">a</span>²<span class="m">ω</span>²) = 0; eliminating the fraction from Re <span class="m">F</span>(<span class="m">iω</span>) = 0 gives <span class="m">H</span>(<span class="m">B</span>) = <span class="m">B</span>[1 + cos(<span class="m">rω</span>) − (<span class="m">r</span>/<span class="m">a</span>) sinc(<span class="m">rω</span>)] − (<span class="m">h</span> − <span class="m">m</span>/<span class="m">a</span>) = 0. Since |sinc| ≤ 1 and <span class="m">Br</span> ≤ 0.003, <span class="m">ca</span>/(1+<span class="m">a</span>²<span class="m">ω</span>²) ≥ 0.020 − 0.003 = 0.017, yielding 1+<span class="m">a</span>²<span class="m">ω</span>² ≤ 0.112/0.017 &lt; 6.59 and thus <span class="m">ω</span> &lt; 6; hence 0 ≤ <span class="m">rω</span> ≤ 0.012, sinc(<span class="m">rω</span>) &gt; 0, so <span class="m">ca</span>/(1+<span class="m">a</span>²<span class="m">ω</span>²) ≤ 0.020 and <span class="m">ω</span> &gt; 5. On [5, 6], <span class="m">G</span>(5) &lt; 0 &lt; <span class="m">G</span>(6) and since sinc is non-increasing, ∂<span class="m">G</span>/∂<span class="m">ω</span> ≥ 2<span class="m">ca</span>³<span class="m">ω</span>/(1+<span class="m">a</span>²<span class="m">ω</span>²)² &gt; 0.0045, giving a unique <span class="m">ω</span>(<span class="m">B</span>) ∈ (5, 6) with 0 ≤ <span class="m">dω</span>/<span class="m">dB</span> ≤ 0.002/0.0045 &lt; 0.45. The bracket in <span class="m">H</span> lies in [1.994928, 2] and the negative derivative term from cos(<span class="m">rω</span>) has magnitude at most 1.5×0.002×0.012×0.45, so <span class="m">H</span>′(<span class="m">B</span>) &gt; 1.99, establishing a unique nonzero-frequency imaginary-axis crossing <span class="m">B</span><sup>*</sup> ≈ 0.59650972 ∈ [0.595, 0.597]. Increasing <span class="m">r</span> continuously from 0 to 2 ms at <span class="m">B</span> = 0.55 and <span class="m">B</span> = 0.65 keeps <span class="m">H</span> strictly nonzero (no imaginary-axis crossings), so by the argument principle the right-half-plane root count matches <span class="m">r</span>=0 (unstable at 0.55, stable at 0.65 by trace/determinant). Continuing along <span class="m">B</span> on (0.48, <span class="m">B</span><sup>*</sup>) and (<span class="m">B</span><sup>*</sup>, 1.5] at fixed <span class="m">r</span> = 2 ms completes the proof. ∎</p>
+
+<!-- ==================== SECTION 8 ==================== -->
+<h1>8. Author Contributions, Ethics, Reproducibility, and AI Assistance Disclosure</h1>
+
+<div class="cope-box">
+<p><strong>Author contributions and ethics.</strong> Sheng Li conceived the ICET hypothesis and research questions and directed the mathematical and computational analyses. The work used simulations only. It involved no human participants or animals.</p>
+<p><strong>AI assistance.</strong> Antigravity and OpenAI Codex assisted with the mathematical checks, software, testing, reference checks, translation and editing. Sheng Li is the sole author and is responsible for the paper.</p>
+<p><strong>Reproducibility.</strong> From <code>simulation/</code>, run <code>python -B -m unittest -v</code> and <code>python -B icet_simulation.py</code> with master seed 20261215. The repository lists the environment and checksums. The English illustrations have a separate manifest.</p>
+</div>
+
+<h1>References</h1>
+<ul class="ref-list">
+  <li id="r1"><span class="ref-id">[1]</span>Chalmers DJ (1995). Absent Qualia, Fading Qualia, Dancing Qualia. In <em>Conscious Experience</em>, pp. 309–328. <a class="ext" href="https://consc.net/papers/qualia.html">consc.net/papers/qualia.html</a></li>
+  <li id="r2"><span class="ref-id">[2]</span>Tononi G (2004). An information integration theory of consciousness. <em>BMC Neuroscience</em>, 5: 42. <a class="ext" href="https://doi.org/10.1186/1471-2202-5-42">doi:10.1186/1471-2202-5-42</a></li>
+  <li id="r3"><span class="ref-id">[3]</span>Tononi G, Boly M, Massimini M, Koch C (2016). Integrated information theory: from consciousness to its physical substrate. <em>Nat. Rev. Neurosci.</em>, 17: 450–461. <a class="ext" href="https://doi.org/10.1038/nrn.2016.44">doi:10.1038/nrn.2016.44</a></li>
+  <li id="r4"><span class="ref-id">[4]</span>Albantakis L, Barbosa L, Findlay G, et al. (2023). Integrated information theory (IIT) 4.0. <em>PLOS Comput. Biol.</em>, 19(10): e1011465. <a class="ext" href="https://doi.org/10.1371/journal.pcbi.1011465">doi:10.1371/journal.pcbi.1011465</a></li>
+  <li id="r5"><span class="ref-id">[5]</span>Chang AYC, Biehl M, Yu Y, Kanai R (2020). Information Closure Theory of Consciousness. <em>Front. Psychol.</em>, 11: 1504. <a class="ext" href="https://doi.org/10.3389/fpsyg.2020.01504">doi:10.3389/fpsyg.2020.01504</a></li>
+  <li id="r6"><span class="ref-id">[6]</span>Popiel NJM, Khajehabdollahi S, Abeyasinghe PM, et al. (2020). The emergence of integrated information, complexity, and "consciousness" at criticality. <em>Entropy</em>, 22(3): 339. <a class="ext" href="https://doi.org/10.3390/e22030339">doi:10.3390/e22030339</a></li>
+  <li id="r7"><span class="ref-id">[7]</span>Hoel EP, Albantakis L, Tononi G (2013). Quantifying causal emergence shows that macro can beat micro. <em>PNAS</em>, 110(49): 19790–19795. <a class="ext" href="https://doi.org/10.1073/pnas.1314922110">doi:10.1073/pnas.1314922110</a></li>
+  <li id="r8"><span class="ref-id">[8]</span>Sperry RW (1977). Forebrain commissurotomy and conscious awareness. <em>J. Med. Philos.</em>, 2(2): 101–126. <a class="ext" href="https://doi.org/10.1093/jmp/2.2.101">doi:10.1093/jmp/2.2.101</a></li>
+  <li id="r9"><span class="ref-id">[9]</span>Sergent J (1986). Subcortical coordination of hemisphere activity in commissurotomized patients. <em>Brain</em>, 109(2): 357–369. <a class="ext" href="https://doi.org/10.1093/brain/109.2.357">doi:10.1093/brain/109.2.357</a></li>
+  <li id="r10"><span class="ref-id">[10]</span>Pinto Y, Neville DA, Otten M, et al. (2017). Split brain: divided perception but undivided consciousness. <em>Brain</em>, 140(5): 1231–1237. <a class="ext" href="https://doi.org/10.1093/brain/aww358">doi:10.1093/brain/aww358</a></li>
+  <li id="r11"><span class="ref-id">[11]</span>de Haan EHF, Corballis PM, Hillyard SA, et al. (2020). Split-Brain: What We Know Now and Why This is Important for Understanding Consciousness. <em>Neuropsychol. Rev.</em>, 30: 224–233. <a class="ext" href="https://doi.org/10.1007/s11065-020-09439-3">doi:10.1007/s11065-020-09439-3</a></li>
+  <li id="r12"><span class="ref-id">[12]</span>Genç E, Bergmann J, Singer W, Kohler A (2011). Interhemispheric connections shape subjective experience of bistable motion. <em>Curr. Biol.</em>, 21(17): 1494–1499. <a class="ext" href="https://doi.org/10.1016/j.cub.2011.08.003">doi:10.1016/j.cub.2011.08.003</a></li>
+  <li id="r13"><span class="ref-id">[13]</span>Chiappini E, Sel A, Hibbard PB, et al. (2022). Increasing interhemispheric connectivity between human visual motion areas uncovers asymmetric sensitivity to horizontal motion. <em>Curr. Biol.</em>, 32(18): 4064–4070. <a class="ext" href="https://doi.org/10.1016/j.cub.2022.07.050">doi:10.1016/j.cub.2022.07.050</a></li>
+  <li id="r14"><span class="ref-id">[14]</span>Bekir S, et al. (2026; online Dec 2025). No disconnection syndrome after near-complete callosotomy. <em>Commun. Psychol.</em>, 4: 9. <a class="ext" href="https://doi.org/10.1038/s44271-025-00377-5">doi:10.1038/s44271-025-00377-5</a></li>
+  <li id="r15"><span class="ref-id">[15]</span>Santander T, et al. (2025). Full interhemispheric integration sustained by a fraction of posterior callosal fibers. <em>PNAS</em>. <a class="ext" href="https://doi.org/10.1073/pnas.2520190122">doi:10.1073/pnas.2520190122</a></li>
+  <li id="r16"><span class="ref-id">[16]</span>Wilson HR, Cowan JD (1972). Excitatory and inhibitory interactions in localized populations of model neurons. <em>Biophys. J.</em>, 12(1): 1–24. <a class="ext" href="https://doi.org/10.1016/S0006-3495(72)86068-5">doi:10.1016/S0006-3495(72)86068-5</a></li>
+  <li id="r17"><span class="ref-id">[17]</span>Wong KF, Wang XJ (2006). A recurrent network mechanism of time integration in perceptual decisions. <em>J. Neurosci.</em>, 26(4): 1314–1328. <a class="ext" href="https://doi.org/10.1523/JNEUROSCI.3733-05.2006">doi:10.1523/JNEUROSCI.3733-05.2006</a></li>
+  <li id="r18"><span class="ref-id">[18]</span>Teramae J, Tanaka D (2004). Robustness of the noise-induced phase synchronization in a general class of limit cycle oscillators. <em>Phys. Rev. Lett.</em>, 93: 204103. <a class="ext" href="https://doi.org/10.1103/PhysRevLett.93.204103">doi:10.1103/PhysRevLett.93.204103</a></li>
+  <li id="r19"><span class="ref-id">[19]</span>Pecora LM, Carroll TL (1998). Master stability functions for synchronized coupled systems. <em>Phys. Rev. Lett.</em>, 80: 2109–2112. <a class="ext" href="https://doi.org/10.1103/PhysRevLett.80.2109">doi:10.1103/PhysRevLett.80.2109</a></li>
+  <li id="r20"><span class="ref-id">[20]</span>Mancilla JG, Lewis TJ, Pinto DJ, Rinzel J, Connors BW (2007). Synchronization of electrically coupled pairs of inhibitory interneurons in neocortex. <em>J. Neurosci.</em>, 27(8): 2058–2073. <a class="ext" href="https://doi.org/10.1523/JNEUROSCI.2715-06.2007">doi:10.1523/JNEUROSCI.2715-06.2007</a></li>
+  <li id="r21"><span class="ref-id">[21]</span>Lowet E, Roberts M, Hadjipapas A, Peter A, van der Eerden J, De Weerd P (2015). Input-dependent frequency modulation of cortical gamma oscillations shapes spatial synchronization and enables phase coding. <em>PLOS Comput. Biol.</em>, 11(2): e1004072. <a class="ext" href="https://doi.org/10.1371/journal.pcbi.1004072">doi:10.1371/journal.pcbi.1004072</a></li>
+  <li id="r22"><span class="ref-id">[22]</span>Pham QC, Tabareau N, Slotine JJ (2009). A contraction theory approach to stochastic incremental stability. <em>IEEE Trans. Autom. Control</em>, 54(4): 816–820. <a class="ext" href="https://doi.org/10.1109/TAC.2008.2009619">doi:10.1109/TAC.2008.2009619</a></li>
+  <li id="r23"><span class="ref-id">[23]</span>Bolhasani E, Azizi Y, Valizadeh A, Perc M (2017). Synchronization of oscillators through time-shifted common inputs. <em>Phys. Rev. E</em>, 95: 032207. <a class="ext" href="https://doi.org/10.1103/PhysRevE.95.032207">doi:10.1103/PhysRevE.95.032207</a></li>
+  <li id="r24"><span class="ref-id">[24]</span>Lautenbacher R, et al. (2024). Sufficient synchronization conditions for resistively and memristively coupled oscillators of FitzHugh–Nagumo-type. <em>Discover Appl. Sci.</em>, 6: 198. <a class="ext" href="https://doi.org/10.1007/s42452-024-05791-8">doi:10.1007/s42452-024-05791-8</a></li>
+  <li id="r25"><span class="ref-id">[25]</span>Moravec H (1977). Intelligent Machines: How to get there from here and what to do afterwards. CMU Robotics Archive. <a class="ext" href="https://frc.ri.cmu.edu/~hpm/project.archive/general.articles/1977/smart">frc.ri.cmu.edu/~hpm/.../1977/smart</a></li>
+  <li id="r26"><span class="ref-id">[26]</span>Chalmers DJ (2012). The Singularity: A Reply. <em>J. Conscious. Stud.</em>, 19(7–8): 141–167. <a class="ext" href="https://consc.net/papers/singreply.pdf">consc.net/papers/singreply.pdf</a></li>
+  <li id="r27"><span class="ref-id">[27]</span>Wiley K, Koene RA (2015). The fallacy of favoring gradual replacement mind uploading over scan-and-copy. <a class="ext" href="https://arxiv.org/abs/1504.06320">arXiv:1504.06320</a></li>
+  <li id="r28"><span class="ref-id">[28]</span>Bi GQ, Poo MM (1998). Synaptic modifications in cultured hippocampal neurons: dependence on spike timing, synaptic strength, and postsynaptic cell type. <em>J. Neurosci.</em>, 18(24): 10464–10472. <a class="ext" href="https://doi.org/10.1523/JNEUROSCI.18-24-10464.1998">doi:10.1523/JNEUROSCI.18-24-10464.1998</a></li>
+  <li id="r29"><span class="ref-id">[29]</span>Gütig R, Aharonov R, Rotter S, Sompolinsky H (2003). Learning input correlations through nonlinear temporally asymmetric Hebbian plasticity. <em>J. Neurosci.</em>, 23(9): 3697–3714. <a class="ext" href="https://doi.org/10.1523/JNEUROSCI.23-09-03697.2003">doi:10.1523/JNEUROSCI.23-09-03697.2003</a></li>
+  <li id="r30"><span class="ref-id">[30]</span>Hogri R, Bamford SA, Taub AH, et al. (2015). A neuro-inspired model-based closed-loop neuroprosthesis for the substitution of a cerebellar learning function in anesthetized rats. <em>Sci. Rep.</em>, 5: 8451. <a class="ext" href="https://doi.org/10.1038/srep08451">doi:10.1038/srep08451</a></li>
+  <li id="r31"><span class="ref-id">[31]</span>Buccelli S, Bornat Y, Colombi I, et al. (2019). A neuromorphic prosthesis to restore communication in neuronal networks. <em>iScience</em>, 19: 402–414. <a class="ext" href="https://doi.org/10.1016/j.isci.2019.07.046">doi:10.1016/j.isci.2019.07.046</a></li>
+  <li id="r32"><span class="ref-id">[32]</span>Zaaimi B, et al. (2023). Closed-loop optogenetic control of the dynamics of neural activity in non-human primates. <em>Nat. Biomed. Eng.</em> (<a class="ext" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7614485/">PMC7614485</a>)</li>
+  <li id="r33"><span class="ref-id">[33]</span>Grennan I, et al. (2025). Phase-dependent closed-loop deep brain stimulation of the fornix provides bidirectional manipulation of hippocampal theta oscillations. <em>Brain Stimulation</em>. <a class="ext" href="https://doi.org/10.1016/j.brs.2025.04.019">doi:10.1016/j.brs.2025.04.019</a></li>
+  <li id="r34"><span class="ref-id">[34]</span>Neukart F (2026). A multiscale dynamical framework for continuity-preserving brain replacement. <em>BioSystems</em>, 269: 105958. <a class="ext" href="https://doi.org/10.1016/j.biosystems.2026.105958">doi:10.1016/j.biosystems.2026.105958</a></li>
+  <li id="r35"><span class="ref-id">[35]</span>Pacheco Alvaro (2026a). Becoming an Old Part: Incorporation, Causal Handover and Survival through Gradual Neural Replacement. Zenodo preprint. <a class="ext" href="https://zenodo.org/records/24432789">zenodo.org/records/24432789</a></li>
+  <li id="r36"><span class="ref-id">[36]</span>Pacheco Alvaro (2026b). Preservation or Compensation?: A Protocol for Testing Whether an Artificial Substitute Takes Over a Neural Component's Causal Contribution. Zenodo preprint. <a class="ext" href="https://zenodo.org/records/24432812">zenodo.org/records/24432812</a></li>
+  <li id="r37"><span class="ref-id">[37]</span>Cogitate Consortium, et al. (2025). Adversarial testing of global neuronal workspace and integrated information theories of consciousness. <em>Nature</em>, 642: 133–142. <a class="ext" href="https://doi.org/10.1038/s41586-025-08888-1">doi:10.1038/s41586-025-08888-1</a></li>
+  <li id="r38"><span class="ref-id">[38]</span>Hinton G, Vinyals O, Dean J (2015). Distilling the knowledge in a neural network. <a class="ext" href="https://arxiv.org/abs/1503.02531">arXiv:1503.02531</a></li>
+  <li id="r39"><span class="ref-id">[39]</span>Williams RJ (1992). Simple statistical gradient-following algorithms for connectionist reinforcement learning. <em>Machine Learning</em>, 8: 229–256.</li>
+  <li id="r40"><span class="ref-id">[40]</span>Benettin G, Galgani L, Giorgilli A, Strelcyn JM (1980). Lyapunov characteristic exponents for smooth dynamical systems and for Hamiltonian systems. Part 2. <em>Meccanica</em>, 15: 21–30. <a class="ext" href="https://doi.org/10.1007/BF02128237">doi:10.1007/BF02128237</a></li>
+  <li id="r41"><span class="ref-id">[41]</span>Bobadilla-Suarez S (2026). Unity requires physically enforced agreement. PsyArXiv (2026-11-17) / arXiv:2612.19061. <a class="ext" href="https://doi.org/10.31234/osf.io/dkqep_v1">doi:10.31234/osf.io/dkqep_v1</a></li>
+  <li id="r42"><span class="ref-id">[42]</span>Acerbi L, Dokka K, Angelaki DE, Ma WJ (2018). Bayesian comparison of explicit and implicit causal inference strategies in multisensory heading perception. <em>PLOS Comput. Biol.</em>, 14(7): e1006110. <a class="ext" href="https://doi.org/10.1371/journal.pcbi.1006110">doi:10.1371/journal.pcbi.1006110</a></li>
+  <li id="r43"><span class="ref-id">[43]</span>Lowet E, Roberts MJ, Peter A, Gips B, De Weerd P (2017). A quantitative theory of gamma synchronization in macaque V1. <em>eLife</em>, 6: e26642. <a class="ext" href="https://doi.org/10.7554/eLife.26642">doi:10.7554/eLife.26642</a></li>
+  <li id="r44"><span class="ref-id">[44]</span>Kraikivski P (2022). A Dynamic Mechanistic Model of Perceptual Binding. <em>Mathematics</em>, 10(7): 1135. <a class="ext" href="https://doi.org/10.3390/math10071135">doi:10.3390/math10071135</a></li>
+</ul>
+
+</body>
+</html>

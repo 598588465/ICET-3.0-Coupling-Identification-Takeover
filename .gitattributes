@@ -1,0 +1,5 @@
+simulation/results/*.json text eol=lf
+English/*.json text eol=lf
+English/*.html text eol=lf
+*.pdf binary
+*.png binary

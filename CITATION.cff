@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software, dataset, or manuscript, please cite it as below."
 type: software
-title: "ICET 3.0 (v2.5.1): Coupling Identification Under Input Conflict and Closed-Loop Takeover — Computational Models and Reproducible Simulation Suite"
-version: "2.5.1"
+title: "ICET 3.0 (v2.5.2): Coupling Identification Under Input Conflict and Closed-Loop Takeover — Computational Models and Reproducible Simulation Suite"
+version: "2.5.2"
 date-released: "2026-12-26"
-doi: "10.5281/zenodo.25647143"
+url: "https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/tag/v2.5.2"
 repository-code: "https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover"
 license: MIT
 authors:

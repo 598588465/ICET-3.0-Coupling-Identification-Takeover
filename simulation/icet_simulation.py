@@ -958,13 +958,16 @@ def run_experiment_h3_and_distillation():
     }
 
 
-def plot_figures(b1_res, d1_res, h3_res, figure_dir=FIG_DIR):
+def plot_figures(b1_res, d1_res, h3_res, figure_dir=FIG_DIR, *, force_english=False):
     """Generate 300 DPI publication figures (v2.5)."""
     figure_dir = Path(figure_dir)
     figure_dir.mkdir(parents=True, exist_ok=True)
     fonts = {font.name for font in font_manager.fontManager.ttflist}
     zh_font = next((name for name in ("Microsoft YaHei", "Noto Sans CJK SC", "SimHei",
                                      "PingFang SC", "Source Han Sans SC") if name in fonts), None)
+
+    if force_english:
+        zh_font = None
 
     def label(zh, en):
         return zh if zh_font else en
@@ -1023,7 +1026,7 @@ def plot_figures(b1_res, d1_res, h3_res, figure_dir=FIG_DIR):
     a.set(xlabel=label("冲突幅度 D", "Conflict D"), ylabel=label("平均同步度 R", "Mean R"),
           ylim=(0.23, 1), xlim=(0, 1.1))
     a.set_title(label("A   反向输入探针", "A   Differential input"), loc="left")
-    a.legend(ncol=2, loc="lower left", bbox_to_anchor=(0.39, 0.115), frameon=True, facecolor="white",
+    a.legend(ncol=2, loc="lower left", bbox_to_anchor=(0.34, 0.065) if force_english else (0.39, 0.115), frameon=True, facecolor="white",
              edgecolor="none", framealpha=0.95, columnspacing=0.8, handlelength=1.4)
     noise = b1_res["noise_disc"]
     for key, color, name in (("b0", rust, "B = 0"), ("b12", teal, "B = 1.2")):
@@ -1047,7 +1050,8 @@ def plot_figures(b1_res, d1_res, h3_res, figure_dir=FIG_DIR):
     a.set(xlabel=label("每路延迟 (ms)", "Delay per path (ms)"), ylabel=label("跟踪得分 C", "Tracking score C"),
           xticks=[2, 6, 12, 18, 24, 30], ylim=(0.24, 0.90), xlim=(0.2, 31))
     a.set_title(label("A   延迟扫描与 2 ms 读出对照", "A   Delay sweep & 2 ms readout controls"), loc="left")
-    a.legend(loc="lower left", frameon=True, facecolor="white", edgecolor="none", framealpha=0.92)
+    a.legend(loc="lower left", bbox_to_anchor=(0.11, 0.025) if force_english else None,
+             frameon=True, facecolor="white", edgecolor="none", framealpha=0.92)
 
     for key, color, name in (("Perturbed_Replay", rust, label("同相回放", "Aligned replay")),
                              ("Perturbed_2ms", teal, label("STDP 闭环", "STDP feedback"))):
@@ -1055,7 +1059,8 @@ def plot_figures(b1_res, d1_res, h3_res, figure_dir=FIG_DIR):
         ci = stats.t.ppf(0.975, len(curves) - 1) * curves.std(axis=0, ddof=1) / np.sqrt(len(curves))
         band(z, np.arange(curves.shape[1]), curves.mean(axis=0), ci, color, name, marker=None)
     z.set(xlabel=label("外扰后时间 (ms)", "Time since kick (ms)"),
-          ylabel=label("相对无扰轨迹的偏差", "Deviation from baseline"), xlim=(0, 150), ylim=(-0.12, 0.53))
+          ylabel=label("相对无扰轨迹的偏差", "Deviation from baseline"), xlim=(0, 150),
+          ylim=(-0.19, 0.53) if force_english else (-0.12, 0.53))
     z.set_title(label("B   未见外扰后的输出恢复（前 150 ms）", "B   Recovery after unseen kick (0–150 ms)"), loc="left")
     z.legend(loc="upper right")
     save(fig, "fig3_d1_spiking_silencing.png")
@@ -1134,12 +1139,12 @@ def main():
         staging = Path(tmp)
         plot_figures(b1, d1, h3, staging)
         for name, data in (("icet_simulation_details.json", detailed), ("icet_simulation_results.json", summary)):
-            (staging / name).write_text(json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf8")
+            (staging / name).write_text(json.dumps(data, ensure_ascii=False, indent=2, allow_nan=False), encoding="utf8", newline="\n")
         manifest = {"version": "2.5", "master_seed": MASTER_SEED, "files": {}}
         for path in sorted(staging.iterdir()):
             rel = ("results/" if path.suffix == ".json" else "figures/") + path.name
             manifest["files"][rel] = {"bytes": path.stat().st_size, "sha256": _sha256(path)}
-        (staging / "manifest_sha256.json").write_text(json.dumps(manifest, indent=2), encoding="utf8")
+        (staging / "manifest_sha256.json").write_text(json.dumps(manifest, indent=2), encoding="utf8", newline="\n")
         for path in sorted(staging.iterdir()):
             folder = RES_DIR if path.suffix == ".json" else FIG_DIR
             folder.mkdir(parents=True, exist_ok=True)

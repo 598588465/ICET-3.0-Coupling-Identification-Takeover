@@ -1,23 +1,31 @@
-# ICET 3.0 (v2.5.1) — Coupling Identification Under Input Conflict and Closed-Loop Takeover
+# ICET 3.0 · Coupling identification under input conflict and closed-loop takeover
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25647143.svg)](https://doi.org/10.5281/zenodo.25647143)
-[![License: MIT / CC BY 4.0](https://img.shields.io/badge/License-MIT%20(Code)%20%2F%20CC%20BY%204.0%20(Paper)-00776E.svg)](LICENSE)
+**输入冲突下的双模块耦合辨识与闭环接管**
 
-**输入冲突下的双模块耦合辨识与闭环接管：信息因果涌现理论（ICET）的计算模型与体验报告预测**
+李晟 / Sheng Li · Independent Researcher, Shenzhen, China · Track A v2.5.2 · 26 December 2026
 
-- **Author**: 李晟 (Sheng Li), Independent Researcher, Shenzhen, China
-- **Version**: `v2.5.1` (2026-12-26; initial Zenodo DOI: [10.5281/zenodo.25647143](https://doi.org/10.5281/zenodo.25647143))
-- **Citation (APA)**: Li, S. (2026). *Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET)*. Zenodo. https://doi.org/10.5281/zenodo.25647143
-- **Licenses**:
-  - Code (`simulation/*.py`): **MIT License**
-  - Manuscript, Figures & Simulation Outputs (`*.pdf`, `*.html`, `*.md`, `*.png`, `*.json`): **CC BY 4.0**
-- **AI Assistance Disclosure**: Under author direction and approval, Antigravity (Google DeepMind) and OpenAI Codex assisted with mathematical verification, Python implementation/testing, bibliographic checks, and manuscript editing. All theoretical framing, interpretation, and scholarly responsibility rest solely with Li Sheng.
+[English paper (PDF)](English/ICET_v2.5.2_English.pdf) · [English HTML source](English/ICET_v2.5.2_English.html) · [中文原稿 v2.5.1](ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.pdf) · [Zenodo version history](https://doi.org/10.5281/zenodo.25647142)
 
-### What's New in `v2.5.1` (Theoretical & Bibliographic Refinement; Simulation Suite `v2.5.0` Unchanged)
-- Added official Zenodo DOI archival reference (`10.5281/zenodo.25647143`) and citation metadata.
-- Added comparative discussion & verified citations for **Bobadilla-Suarez (2026)** (*Unity requires physically enforced agreement*, PsyArXiv `doi:10.31234/osf.io/dkqep_v1` / `arXiv:2612.19061`), **Acerbi et al. (2018)**, **Lowet et al. (2017)**, and **Kraikivski (2022)**.
-- Tightened the operational definition of conflict `D` to distinguish **mutually incompatible demands on the same object/attribute** from **compatible feature diversity** (e.g., red circle + blue square), requiring a compatible-diversity control arm.
-- Strengthened Section 6 pre-registration criteria to test **≥3 pre-specified levels of independently calibrated `b`** on a fixed scale, distinguishing linear interaction `θ3 bd` from reciprocal-slope linear-coupling competitors (`−2k/(1+c+2b)`) and main-effect threshold shifts.
+## What does ICET predict?
+
+ICET proposes that internal effective causal coupling, external informational divergence and endogenous noise jointly predict a system’s capacity to sustain unified experience. The stronger claim is that a calibrated model should retain predictive power across tasks and physical substrates.
+
+This study tests coordination, coupling identification and feedback recovery in two software models. Section 6 proposes a human study of coherence reports. The study has not been preregistered or conducted. Experiential unity, the full three-way interaction and cross-substrate prediction remain open questions.
+
+**核心假说**　系统维持统一体验的能力，可以通过内部有效因果耦合、外部信息分叉和内源噪声之间的定量关系加以预测。该关系能否跨任务和物理载体保持预测力，仍待独立检验。本文提供计算模型结果和一项人类体验报告的检验方案。
+
+## Changes in v2.5.2
+
+- Adds the English edition and four reproducible English figures. Simulation equations, seeds and numeric results are unchanged.
+- Clarifies the coupling conditions, the distinction between feedback and replay, and the competing observer example.
+- Restores the full recovery curve in the English Figure 3 and keeps its legend clear of the control data.
+- Standardizes the archived JSON files on LF line endings and provides separate checksums for the English edition.
+
+The Chinese source files are preserved for comparison. Their first-release DOI refers to [v2.5.0](https://doi.org/10.5281/zenodo.25647143). Use [v2.5.1](https://doi.org/10.5281/zenodo.25647442) to cite that specific revision, or the [series DOI](https://doi.org/10.5281/zenodo.25647142) for all versions.
+
+**Citation**　Li, S. (2026). *Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET)*. Track A, v2.5.2. [GitHub release](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/tag/v2.5.2).
+
+**Licensing and assistance**　Code is licensed under MIT. The manuscript, figures and data are licensed under CC BY 4.0. See [LICENSE](LICENSE). Antigravity and OpenAI Codex assisted with analysis checks, code, testing, literature checks, translation and editing. Sheng Li is the sole author.
 
 ## Summary of Main Computational Results (v2.5)
 
@@ -29,7 +37,7 @@
 2. **Experiment D1 (400-Neuron LIF Spiking Controller, `n = 24` paired seeds)**:
    - Pair-based multiplicative STDP (Bi & Poo 1998; Gütig et al. 2003 `mu = 1`, zero-lag omitted) produced a linear readout aligned with hidden per-seed sensory polarities (`cos = +0.916`, per-element RMS `1.117`, L2 norm `15.79`), yielding 2 ms tracking score `0.8138 ± 0.0031` and declining to `0.6870 ± 0.0073` at 18 ms.
    - Matching the RMS/L2 norm of a frozen random readout did not recover tracking (`0.3867 ± 0.2443`).
-   - **Transparent Comparator**: 20 ms binned spike-count covariance (`0.8556 ± 0.0045`) and sign (`0.8545 ± 0.0039`) readouts ignoring fine intra-bin spike order also aligned polarity and scored higher, showing this task does not isolate fine spike-timing specificity.
+   - In the same task, 20 ms binned spike-count covariance (`0.8556 ± 0.0045`) and sign (`0.8545 ± 0.0039`) readouts ignoring fine intra-bin spike order also aligned polarity and scored higher, showing this task does not isolate fine spike-timing specificity.
    - Within-test-window 750 ms circular time-shifted replay (code tolerance `1e-14`, observed max `drive_ms` diff `6.94e-18`, firing rate `23.876 vs. 23.926 Hz`) dropped to `0.5006 ± 0.0037`.
    - After an unseen `+0.50` plant kick at `1.60 s`, closed-loop feedback reduced 300 ms recovery deviation RMS relative to aligned replay (`0.09954` vs. `0.10899`; paired diff `0.00945 [0.00765, 0.01125]`).
 3. **Pre-Registrable Human Prediction**:
@@ -43,12 +51,15 @@ Verified environment: `Python 3.14.4`, `numpy==2.5.5`, `scipy==1.18.1`, `matplot
 cd simulation
 python -B -m unittest -v
 python -B icet_simulation.py
+python -B english_figures.py
 ```
 
 All 6 generated outputs (`4 PNG + 2 JSON`) and their batch SHA-256 checksums are recorded in `simulation/results/manifest_sha256.json`.
 
+The English figure script uses the archived numeric arrays and writes to English/figures/. The four figures use DejaVu Sans, 300 dpi and 8.0 × 2.95 inch canvases. See the [English manifest](English/manifest.json). Library versions and fonts can change PNG bytes. Run **python verify_archive.py** on the original download before regenerating files.
+
 ## Repository Layout
-- `ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.pdf` — Final typeset v2.5 preprint PDF (portable relative-path build)
+- `ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.pdf` — Original Chinese v2.5.1 preprint PDF (portable relative-path build)
 - `ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.html` — Editable HTML source (uses relative `simulation/figures/*.png` paths)
 - `ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.md` — Editable Markdown source
 - `.zenodo.json` — Automated Zenodo DOI archival metadata (`Publication / Preprint`, author `Li, Sheng`)
