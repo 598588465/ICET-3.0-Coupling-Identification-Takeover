@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, dataset, or manuscript, please cite it as below."
+type: software
+title: "ICET 3.0 (v2.5): Coupling Identification Under Input Conflict and Closed-Loop Takeover — Computational Models and Reproducible Simulation Suite"
+version: "2.5.0"
+date-released: "2026-12-25"
+repository-code: "https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover"
+license: MIT
+authors:
+  - family-names: "Li"
+    given-names: "Sheng"
+    affiliation: "Independent Researcher, Shenzhen, China"
+keywords:
+  - "Information-Causal Emergence Theory"
+  - "ICET"
+  - "decision synchrony"
+  - "delay differential equations"
+  - "spiking neural networks"
+  - "STDP"
+  - "closed-loop control"
+  - "consciousness unity"
+abstract: >-
+  Reproducible Stage 1 computational modeling package and v2.5 preprint manuscript for
+  Information-Causal Emergence Theory (ICET 3.0), including exact delayed transverse
+  stability analysis, matched linear controls, sparse behavioral observation ROC-AUC
+  benchmarks, hidden-polarity LIF spiking takeover with pair-based STDP and rate-covariance
+  comparators, aligned replay perturbation tests, and a pre-registrable human-report
+  interaction prediction.

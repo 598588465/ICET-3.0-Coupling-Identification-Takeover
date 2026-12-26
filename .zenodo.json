@@ -1,0 +1,27 @@
+{
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "title": "输入冲突下的双模块耦合辨识与闭环接管：信息因果涌现理论（ICET）的计算模型与体验报告预测 / Coupling Identification Under Input Conflict and Closed-Loop Takeover: Computational Models and Experience-Report Predictions of Information-Causal Emergence Theory (ICET v2.5)",
+  "creators": [
+    {
+      "name": "Li, Sheng",
+      "affiliation": "Independent Researcher, Shenzhen, China"
+    }
+  ],
+  "description": "<p><strong>Information-Causal Emergence Theory (ICET 3.0, Track A Computational Preprint, v2.5.0)</strong> by Li Sheng (李晟), Independent Researcher, Shenzhen, China.</p><p>Internal effective coupling may govern how distributed systems maintain coordination under divergent inputs. Building on split-brain studies, common-input synchronization, and organizational invariance, ICET formulates a focused computational and empirical framework with two reproducible Stage 1 models and one pre-registrable human-report interaction prediction:</p><ul><li><strong>Experiment B1 (Delayed Adaptive Decision Model):</strong> Proves the exact 2 ms transverse linear stability boundary at the unforced origin (B* ≈ 0.59651, confirmed by discrete Euler spectral convergence) and a zero-delay forced mean-square error bound (B &gt; 0.620). Raising input conflict D from 0 to 0.35 widens the strongly coupled minus disconnected synchrony gap by 0.4564 [0.4374, 0.4755] versus 0.2022 in a matched linear control (α = 0). Across 1,000 paired trials of a binary action-sign observer, input conflict raises extreme-coupling AUC from 0.5986 to 0.9953 (+0.3967) under sparse sampling (k = 5 timepoints), whereas dense sampling (k = 2,000) is already near ceiling at zero conflict (0.9999).</li><li><strong>Experiment D1 (400-Neuron LIF Spiking Controller, n = 24 paired seeds):</strong> Pair-based multiplicative STDP yields a linear readout aligned with hidden per-seed sensory polarities (2 ms score 0.8138 ± 0.0031, declining to 0.6870 ± 0.0073 at 18 ms), while RMS/L2-matched frozen random readouts fail (0.3867 ± 0.2443). Transparently reports 20 ms binned spike-count covariance (0.8556 ± 0.0045) and sign (0.8545 ± 0.0039) comparators, showing this task does not isolate fine spike-timing specificity. Under an unseen +0.50 plant kick, closed-loop feedback lowers 300 ms recovery RMS deviation relative to aligned replay (0.09954 vs. 0.10899).</li><li><strong>Pre-Registrable Human Prediction:</strong> logit U = θ0 + θ1 d + θ2 b + θ3 (b × d) + γ^T Z (θ1 &lt; 0, θ3 &gt; 0), awaiting independent human empirical testing.</li></ul><p><strong>Included Artifacts:</strong> Typeset v2.5 preprint PDF, editable HTML (portable relative paths) and Markdown sources, full Python simulation suite (<code>MASTER_SEED = 20261215</code>), 12 automated regression unit tests (12/12 PASS), 4 publication figures (300 DPI PNG), summary/detailed JSON outputs, and SHA-256 verification manifest. Stage 1 results validate software synchronization, coupling identification, and closed-loop tracking, not subjective experience or biological wetware.</p><p><strong>Dual License:</strong> Software/code (<code>simulation/*.py</code>) under MIT License; manuscript text, figures, and simulation data under CC BY 4.0.</p>",
+  "keywords": [
+    "Information-Causal Emergence Theory",
+    "ICET",
+    "Input Conflict",
+    "Coupling Identification",
+    "Delay Differential Equations",
+    "Spiking Neural Networks",
+    "STDP",
+    "Closed-Loop Control",
+    "Consciousness Science",
+    "Split-Brain"
+  ],
+  "license": "cc-by-4.0",
+  "version": "2.5.0",
+  "notes": "Dual license: simulation code (simulation/*.py) is licensed under MIT; manuscript PDF/HTML/MD, figures, and JSON datasets are licensed under CC BY 4.0. AI technical assistance disclosure: Antigravity (Google DeepMind) and OpenAI Codex assisted with mathematical verification, Python implementation/testing, bibliographic checks, and editing under author direction and approval; sole human author and scholarly responsibility: Li Sheng (Shenzhen, China)."
+}

@@ -1,0 +1,30 @@
+{
+  "version": "2.5",
+  "master_seed": 20261215,
+  "files": {
+    "figures/fig1_phase_diagram.png": {
+      "bytes": 109596,
+      "sha256": "ac95d911238938018cf6357bfea2dcaee5c4326b405d3737ca26ef94a21a315e"
+    },
+    "figures/fig2_lockstep_and_noise.png": {
+      "bytes": 204288,
+      "sha256": "26d2ae8da8d470869148d8ac15cd374dd6eae092994c4ca19277021eb2e6ea8c"
+    },
+    "figures/fig3_d1_spiking_silencing.png": {
+      "bytes": 215447,
+      "sha256": "25f66c98ae80656562d484419f113470d91c5733eb9eecb5acf5c2330efbff84"
+    },
+    "figures/fig4_h3_security_distillation.png": {
+      "bytes": 190350,
+      "sha256": "65d6c269b2c12de6454cf500560951580b5008d07d65bf818534cc248587c57f"
+    },
+    "results/icet_simulation_details.json": {
+      "bytes": 1524595,
+      "sha256": "348a0ad9b3aeacb3d0e5a6deaa7d9c6cdb3c11bfe9563dcc8880d2e5d6096817"
+    },
+    "results/icet_simulation_results.json": {
+      "bytes": 29322,
+      "sha256": "8c6db983e426e2065237a5e16e59405e7256060c8c576bee9cbad4e7e4e804b8"
+    }
+  }
+}
