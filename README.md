@@ -1,5 +1,13 @@
 # ICET 3.0 · Coupling identification under input conflict and closed-loop takeover
 
+## ICET 理论与证据补充稿 · Theory and evidence supplement
+
+**[完整学说与证据边界](theory/README.md)** · [分叉容限的推导与反例](theory/tolerance/ICET_分叉容限命题.md) · [人体干预资料](theory/evidence/README.md) · [脑电预测结果](theory/validation/README.md) · [相近研究对照](theory/comparison/README.md)
+
+2026-12-31 · [Theory and evidence](theory/README.md) covers development, experiential unity and subject continuity. The supplement includes a model-specific tolerance result, counterexamples and exploratory analyses of human data. The human datasets do not directly test co-experience. The archived v2.5.2 study below remains unchanged.
+
+## 已归档的计算研究 · Track A v2.5.2
+
 **输入冲突下的双模块耦合辨识与闭环接管**
 
 李晟 / Sheng Li · Independent Researcher, Shenzhen, China · Track A v2.5.2 · 26 December 2026

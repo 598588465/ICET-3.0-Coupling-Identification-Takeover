@@ -3,3 +3,4 @@ English/*.json text eol=lf
 English/*.html text eol=lf
 *.pdf binary
 *.png binary
+theory/** text eol=lf

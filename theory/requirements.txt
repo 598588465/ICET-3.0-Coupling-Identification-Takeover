@@ -1,0 +1,5 @@
+# Only needed for optional numerical and public data recomputation.
+numpy>=1.24
+scipy>=1.10
+requests>=2.31
+openpyxl>=3.1
