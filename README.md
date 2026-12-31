@@ -1,5 +1,13 @@
 # ICET 3.0 · Coupling identification under input conflict and closed-loop takeover
 
+## [完整中英文理论与检验资料 · Full theory and tests](research/README.md)
+
+**[中文理论全文](research/THEORY.zh.md)　·　[Full theory in English](research/THEORY.en.md)　·　[中英文方法论文 PDF / Bilingual preprint](research/ICET-transfer.pdf)　·　[复核记录 / Checks](research/CHECKS.md)**
+
+2026-12-31 · 本次更新区分意识形成、体验统一与主体延续。新论文推导跨任务报告的误差下界，并检验一种对时间尺度敏感的头皮脑电读数。所核公开数据尚不能直接判定三变量核心假说。
+
+This update separates emergence, experiential unity and subject persistence. The companion preprint derives a cross-task error bound and checks a lag-sensitive scalp readout. The public data examined do not directly establish or refute the core hypothesis. The archived v2.5.2 release is unchanged.
+
 ## ICET 理论与证据补充稿 · Theory and evidence supplement
 
 **[完整学说与证据边界](theory/README.md)** · [分叉容限的推导与反例](theory/tolerance/ICET_分叉容限命题.md) · [人体干预资料](theory/evidence/README.md) · [脑电预测结果](theory/validation/README.md) · [相近研究对照](theory/comparison/README.md)

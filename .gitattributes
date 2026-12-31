@@ -4,3 +4,5 @@ English/*.html text eol=lf
 *.pdf binary
 *.png binary
 theory/** text eol=lf
+research/** text eol=lf
+research/*.pdf binary

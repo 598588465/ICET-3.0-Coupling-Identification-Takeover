@@ -1,0 +1,258 @@
+{
+  "schema": 1,
+  "manifest_prefix_bytes": 790273472,
+  "prefix_digests_combined": "fe0a05cca611ce171618879df42c2dc2e200e93ecd0c01084890a27ddc7d35a9",
+  "new_waveforms": {
+    "eligible": 28,
+    "incomplete_downloads": 0,
+    "checks": [
+      {
+        "montage": [
+          "O1",
+          "PO3",
+          "O2",
+          "PO4"
+        ],
+        "lag_samples": 4,
+        "ptp_rule": true,
+        "people": 28,
+        "windows": 559,
+        "negative": 19,
+        "zero": 0,
+        "median_K": -0.00027580012509312253,
+        "median_interval": [
+          -0.0010296136957675052,
+          -9.817166694598843e-06
+        ],
+        "mean_numerator_uV2": -101.0869616594592,
+        "mean_interval": [
+          -279.6030341712859,
+          0.04779268647973975
+        ],
+        "one_sided_exact": 0.04357927665114403
+      },
+      {
+        "montage": [
+          "O1",
+          "PO3",
+          "O2",
+          "PO4"
+        ],
+        "lag_samples": 2,
+        "ptp_rule": true,
+        "people": 28,
+        "windows": 559,
+        "negative": 0,
+        "zero": 0,
+        "median_K": 0.0015738008558577564,
+        "median_interval": [
+          0.0009307862987903672,
+          0.006742682011400929
+        ],
+        "mean_numerator_uV2": 155.39818655377593,
+        "mean_interval": [
+          6.395377431685652,
+          417.52922613806754
+        ]
+      },
+      {
+        "montage": [
+          "O1",
+          "PO3",
+          "O2",
+          "PO4"
+        ],
+        "lag_samples": 8,
+        "ptp_rule": true,
+        "people": 28,
+        "windows": 559,
+        "negative": 9,
+        "zero": 0,
+        "median_K": 0.0014010564558607805,
+        "median_interval": [
+          0.0002555184428442417,
+          0.0020975770544870063
+        ],
+        "mean_numerator_uV2": 222.83802783522137,
+        "mean_interval": [
+          -0.331525581623636,
+          619.4518470954133
+        ]
+      },
+      {
+        "montage": [
+          "PO7",
+          "P7",
+          "PO8",
+          "P8"
+        ],
+        "lag_samples": 4,
+        "ptp_rule": true,
+        "people": 28,
+        "windows": 555,
+        "negative": 12,
+        "zero": 0,
+        "median_K": 0.0001119602136931302,
+        "median_interval": [
+          -0.0002973896062272287,
+          0.0006246766514102473
+        ],
+        "mean_numerator_uV2": 1.6521838264194635,
+        "mean_interval": [
+          -0.5053766548741103,
+          3.938210497100458
+        ]
+      },
+      {
+        "montage": [
+          "O1",
+          "PO3",
+          "O2",
+          "PO4"
+        ],
+        "lag_samples": 4,
+        "ptp_rule": false,
+        "people": 28,
+        "windows": 560,
+        "negative": 19,
+        "zero": 0,
+        "median_K": -0.00027580012509312253,
+        "median_interval": [
+          -0.0010296136957675052,
+          -9.817166694598843e-06
+        ],
+        "mean_numerator_uV2": -101.10745417510152,
+        "mean_interval": [
+          -279.6183349368581,
+          0.022480922708994194
+        ]
+      }
+    ]
+  },
+  "previous_waveforms": {
+    "eligible": 12,
+    "incomplete_downloads": 0,
+    "checks": [
+      {
+        "montage": [
+          "O1",
+          "PO3",
+          "O2",
+          "PO4"
+        ],
+        "lag_samples": 4,
+        "ptp_rule": true,
+        "people": 12,
+        "windows": 240,
+        "negative": 7,
+        "zero": 0,
+        "median_K": -0.00018956860364299343,
+        "median_interval": [
+          -0.0006831565825223395,
+          0.0002736326974194729
+        ],
+        "mean_numerator_uV2": -13.148075432886737,
+        "mean_interval": [
+          -39.45253963625576,
+          0.6466420976792459
+        ]
+      },
+      {
+        "montage": [
+          "O1",
+          "PO3",
+          "O2",
+          "PO4"
+        ],
+        "lag_samples": 2,
+        "ptp_rule": true,
+        "people": 12,
+        "windows": 240,
+        "negative": 0,
+        "zero": 0,
+        "median_K": 0.0008690269033284841,
+        "median_interval": [
+          0.0004847166316475451,
+          0.012609572302557902
+        ],
+        "mean_numerator_uV2": 28.74714880991739,
+        "mean_interval": [
+          4.44592931074047,
+          68.86852325756175
+        ]
+      },
+      {
+        "montage": [
+          "O1",
+          "PO3",
+          "O2",
+          "PO4"
+        ],
+        "lag_samples": 8,
+        "ptp_rule": true,
+        "people": 12,
+        "windows": 240,
+        "negative": 1,
+        "zero": 0,
+        "median_K": 0.0024779805934883863,
+        "median_interval": [
+          0.0010946340359624372,
+          0.010024678766930932
+        ],
+        "mean_numerator_uV2": 30.40923868962992,
+        "mean_interval": [
+          -2.249508929598458,
+          88.65772542994286
+        ]
+      },
+      {
+        "montage": [
+          "PO7",
+          "P7",
+          "PO8",
+          "P8"
+        ],
+        "lag_samples": 4,
+        "ptp_rule": true,
+        "people": 12,
+        "windows": 240,
+        "negative": 6,
+        "zero": 0,
+        "median_K": -5.6759708931709984e-05,
+        "median_interval": [
+          -0.0005659373985182582,
+          0.0010479289240900769
+        ],
+        "mean_numerator_uV2": 2.0762730997921035,
+        "mean_interval": [
+          -4.705070567206196,
+          11.9023532738963
+        ]
+      },
+      {
+        "montage": [
+          "O1",
+          "PO3",
+          "O2",
+          "PO4"
+        ],
+        "lag_samples": 4,
+        "ptp_rule": false,
+        "people": 12,
+        "windows": 240,
+        "negative": 7,
+        "zero": 0,
+        "median_K": -0.00018956860364299343,
+        "median_interval": [
+          -0.0006831565825223395,
+          0.0002736326974194729
+        ],
+        "mean_numerator_uV2": -13.148075432886737,
+        "mean_interval": [
+          -39.45253963625576,
+          0.6466420976792459
+        ]
+      }
+    ]
+  }
+}
