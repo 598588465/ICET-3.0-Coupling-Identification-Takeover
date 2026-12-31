@@ -2,6 +2,12 @@
 
 **[中文理论正文](THEORY.zh.md)** · **[Theory in English](THEORY.en.md)** · [返回首页](../README.md)
 
+理论全文围绕形成、统一和延续展开。这里集中列出[第三节的定量预测](THEORY.zh.md#三-统一体验)所涉及的数据与计算。[第七节](THEORY.zh.md#七-证据与检验)另列尚未完成的检验。
+
+[中英合订本 · Bilingual PDF](ICET-Full-bilingual.pdf) · [中文终稿 PDF](ICET-Full-zh.pdf) · [English PDF](ICET-Full-en.pdf)
+
+The full account covers emergence, unity and persistence. The data here relate to [section 3](THEORY.en.md#3-experiential-unity). [Section 7](THEORY.en.md#7-evidence-and-tests) separates proposed tests from completed studies.
+
 ICET 预测，在其他条件可比时，增强内部有效因果耦合能提高维持统一体验的外部信息分叉容限。要直接检验这一点，既要确认内部耦合的变化，也要问参加者两项内容是否共同出现在同一次体验里。
 
 **目前核查的公开人体数据还缺少这样的直接检验。** 下表列出已经回答的较小问题，以及各项结果的适用范围。

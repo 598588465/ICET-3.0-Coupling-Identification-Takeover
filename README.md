@@ -2,7 +2,38 @@
 
 **Information-Causal Emergence Theory** · 李晟（Sheng Li） · [ORCID](https://orcid.org/0009-0001-2110-3469)
 
-**[阅读中文理论全文](research/THEORY.zh.md)**　·　**[Read the theory in English](research/THEORY.en.md)**　·　[研究与数据](research/README.md)
+**[中英合订本 · Bilingual PDF](research/ICET-Full-bilingual.pdf)**　·　[中文终稿 PDF](research/ICET-Full-zh.pdf)　·　[English PDF](research/ICET-Full-en.pdf)
+
+[中文在线全文](research/THEORY.zh.md) · [Read in English](research/THEORY.en.md) · [研究与数据 / Evidence](research/README.md)
+
+中英合订本共 64 页，每页中文后附对应英文。点按页脚可切换语言。
+
+The 64-page bilingual edition pairs each Chinese page with its English counterpart. Select the other language in the footer to switch.
+
+<details>
+<summary>English reading guide and publications</summary>
+
+## A guide to the theory
+
+ICET proposes that the developing brain’s structure, its ongoing causal activity and its history of interacting with the environment jointly give rise to consciousness. For an existing subject, the theory predicts that stronger internal corrective coupling allows more divergent external cues to be experienced together at comparable noise and timing. The proposed relation should generalize across tasks and substrates. Current human analyses have yet to test this prediction directly.
+
+| Starting question | Read |
+| --- | --- |
+| How does entering a dark room differ from never encountering a world? | [Emergence](research/THEORY.en.md#1-emergence) |
+| What separates recalling an event, reasoning about it and recognizing it as mine? | [Contents of consciousness](research/THEORY.en.md#2-contents-of-consciousness) |
+| How can we notice a mismatch and still experience both cues together? | [Experiential unity](research/THEORY.en.md#3-experiential-unity) |
+| Who persists, a person who has forgotten the past or a duplicate who remembers it all? | [Memory and continuity](research/THEORY.en.md#4-staying-the-same-subject) |
+| Do I walk to the window in a silicon body, or do I watch a copy walk there? | [Artificial consciousness](research/THEORY.en.md#5-artificial-consciousness) |
+| How many selves are there on Earth and the Moon? Can two mature subjects merge? | [Connection and branching](research/THEORY.en.md#6-connection-and-branching) |
+| Which results would warrant revising ICET? | [Evidence and tests](research/THEORY.en.md#7-evidence-and-tests) |
+
+The [computational preprint](https://doi.org/10.5281/zenodo.25649852) studies coupling identification and recovery from disturbances. The [methods preprint](https://doi.org/10.5281/zenodo.25830829) derives a lower bound on prediction errors for reports across tasks. Cite each using its own DOI. For the theoretical text itself, cite the GitHub revision used.
+
+[Evidence and reproduction](research/README.md) · [Earlier analyses](theory/README.md) · [Computation archive](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/tag/v2.5.2)
+
+Sheng Li proposed ICET. AI assisted with editing, translation, programming and checks. See the individual documents for details.
+
+</details>
 
 ICET 提出，发育中的大脑结构、内部持续的因果活动，以及个体与外界交换信息的经历，共同促成意识的形成。
 
@@ -12,7 +43,17 @@ ICET 提出，发育中的大脑结构、内部持续的因果活动，以及个
 
 ICET 进一步预测，内部有效因果耦合、外部信息分叉与内源噪声之间的定量关系在换任务、换物理载体后仍有预测力。现有模型验证了特定条件下的协调效果，人体数据还没有直接检验体验统一性的预测。
 
-记忆被复制、载体逐渐改变或两个成熟主体相连时，原来的我会怎样？见[理论正文第三节](research/THEORY.zh.md)。
+## 从一个问题读起
+
+| 从哪里开始 | 理论正文 |
+| --- | --- |
+| 成年人走进黑屋，和一个大脑从未接触世界，相差在哪里？ | [自我怎样形成](research/THEORY.zh.md#一-自我怎样形成) |
+| 回忆一件往事、推理和感到“那是我的经历”，有什么差别？ | [意识包含什么](research/THEORY.zh.md#二-意识包含什么) |
+| 明明听出配音错了，为什么还能在同一次体验中察觉声音和口型？ | [统一体验与三变量预测](research/THEORY.zh.md#三-统一体验) |
+| 忘掉半生的人和记得一切的副本，谁是原来的我？ | [失忆、片段化与重启](research/THEORY.zh.md#四-原来的我) |
+| 是我借助硅基载体走到了窗边，还是另一个我在窗边？ | [硅基与人工意识](research/THEORY.zh.md#五-硅基与人工意识) |
+| 地球上的 A₁ 和月球上的 A₂ 是几个我？两个成熟主体能融合吗？ | [连接、控制权与分支](research/THEORY.zh.md#六-连接与分支) |
+| 什么结果能让 ICET 改变判断？ | [证据与检验](research/THEORY.zh.md#七-证据与检验) |
 
 ## 两篇预印本分别研究什么
 
@@ -29,14 +70,6 @@ ICET 进一步预测，内部有效因果耦合、外部信息分叉与内源噪
 - [早期证据汇总](theory/README.md)　分叉容限、时序反例、五项脑电预测和两组人体干预资料。
 - [计算研究复现包](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/tag/v2.5.2)　v2.5.2 的程序、图表和结果。
 
-<details>
-<summary>English overview and publications</summary>
-
-ICET proposes that the developing brain’s structure, its ongoing causal activity and its history of interaction with the environment jointly give rise to consciousness. For an existing subject, it predicts that stronger internal corrective coupling allows more divergent external cues to be experienced together at comparable noise and timing. The available human analyses do not directly test this prediction.
-
-[Full theoretical account](research/THEORY.en.md) · [Evidence and data](research/README.md) · [Computational study](https://doi.org/10.5281/zenodo.25649852) · [Cross-task error bound](https://doi.org/10.5281/zenodo.25830829)
-
-</details>
 
 <details>
 <summary>计算研究 v2.5.2 的版本说明、结果和复现命令 · Computational study archive</summary>

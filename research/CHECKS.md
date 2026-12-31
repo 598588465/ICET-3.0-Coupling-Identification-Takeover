@@ -6,11 +6,17 @@
 
 Independent checks here mean separately implemented calculations and distinct manuscript reviews. AI sessions shared a model, environment and underlying data. There is no external laboratory replication, peer review or formal plagiarism report. Local analysis plans were not publicly preregistered.
 
+## 理论终稿 / Final theoretical text
+
+[中文](ICET-Full-zh.pdf)和[英文](ICET-Full-en.pdf)各 32 页。[合订本](ICET-Full-bilingual.pdf)以同一页码配对两种语言，先中文后英文。两版正文均含七章、24 个问题。附录保留变量、数学证明、思想实验的条件和文献对照。第 20 页的五项结果取自[群体计分表](../theory/validation/proxy_scores.csv)，第 25 页示例使用人为设定的报告率。定稿指本版文本及排版。科学命题的证据状态见第七章。
+
+The Chinese and English volumes each have 32 pages. The combined volume pairs the two editions by printed page number, Chinese first. Each covers seven chapters and 24 questions. The appendices retain definitions, derivations, conditions for thought experiments and comparisons with earlier work. Page 20 uses the first five rows of the [group scores](../theory/validation/proxy_scores.csv). The report rates on page 25 are illustrative. Finality refers to the text and layout. Chapter 7 discusses the status of the evidence.
+
 ## 按文件核验 / Checks by file
 
-下列十节文稿审读记录对应[发布时的版本](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/tree/2adf3b55246abb191d5c7947dd8dfa4dd7d77aee/research)。当前中英文理论按形成、统一、延续和证据重排，原有公式与文献可在文末逐项展开。论文 PDF、程序和结果文件沿用发布时的版本。
+下列十节文稿审读记录对应[发布时的版本](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/tree/2adf3b55246abb191d5c7947dd8dfa4dd7d77aee/research)。当前中英文正文按七节展开，补入作者讨论中的思想实验及其限定条件，文末保留九项展开阅读、原有公式及文献。检验建议与已有结果分列，思想实验不计为新增实验。论文 PDF、程序和结果文件沿用发布时的版本。
 
-The ten-section review below refers to the linked publication snapshot. The reading edition groups the text by emergence, unity, persistence and evidence. Expand the end sections for the original equations and sources. The paper, code and result files are unchanged.
+The ten-section review below refers to the linked publication snapshot. The seven-section edition incorporates the author’s thought experiments and qualifications. Proposed tests are separate from completed findings. Nine expandable sections retain the equations and original sources. The paper, code and result files are unchanged.
 
 - **THEORY.zh.md · THEORY.en.md**　两次通读比对十节主张、数学条件和来源。核对双模块模型的正态解、容限单调性及边界，保留旧稿的正交互检验，明列 U 的含义变化。核对完全对称分支的额外假定、Wu 的承载过程延续与主体数判断。 / Cross-read all ten sections, equations and references. Checked the Gaussian model, tolerance conditions, the earlier interaction test, the revised U, symmetric branching and the distinction between a carrying process and subject count.
 - **DATASETS.md**　第二轮回查九项资料的证据范围。已修正双眼竞争资料中等显著时可双按、混合报告区块的按键规则。第九项仅核到元数据。 / Rechecked evidence levels and key instructions, including dual responses at equal salience. Item nine remains metadata only.
