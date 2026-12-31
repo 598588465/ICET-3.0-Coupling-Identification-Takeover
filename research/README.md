@@ -1,34 +1,58 @@
-# ICET　信息因果涌现理论 / Information-Causal Emergence Theory
+# ICET 研究证据与复算资料
 
-李晟 · Sheng Li · [ORCID](https://orcid.org/0009-0001-2110-3469) · 2026-12-31 · Research supplement 1.0
+**[中文理论正文](THEORY.zh.md)** · **[Theory in English](THEORY.en.md)** · [返回首页](../README.md)
 
-**[中文完整理论](THEORY.zh.md)　|　[Complete theory in English](THEORY.en.md)　|　[中英文方法论文 / Bilingual preprint](ICET-transfer.pdf)**
+ICET 预测，在其他条件可比时，增强内部有效因果耦合能提高维持统一体验的外部信息分叉容限。要直接检验这一点，既要确认内部耦合的变化，也要问参加者两项内容是否共同出现在同一次体验里。
 
-> 一个系统维持统一体验的能力，可以通过其内部有效因果耦合、外部信息分叉和内源噪声之间的定量关系加以预测，并且这种关系能够跨越不同任务及物理载体保持可预测性。
+**目前核查的公开人体数据还缺少这样的直接检验。** 下表列出已经回答的较小问题，以及各项结果的适用范围。
 
-在内源噪声、时序、可见度等条件可比时，ICET 预测更强的内部双向纠偏能力能提高维持统一体验的外部分叉容限。听见声音并看见口型，即使知道两者不同步，仍可能属于同一次体验。判断两者是否同源、能否同时答对两道题、两个系统的行为是否协调，都不足以代替这个问题。
+## 人体数据告诉了我们什么
 
-ICET proposes that the ability to sustain experiential unity can be predicted from effective internal causal coupling, divergence of external information and endogenous noise. It predicts transfer across tasks and physical substrates. At comparable noise, timing and visibility, stronger internal corrective coupling should allow greater input divergence. Perceiving a mismatch between a voice and moving lips can coexist with experiencing both together.
+| 问题 | 研究结果 | 资料 |
+| --- | --- | --- |
+| 脑电指标能提高行为预测准确性吗？ | 五项主任务中，加入所测指标后平均 Brier 误差均未下降。这些行为标签没有直接测量体验统一性。 | [五项任务的结果](../theory/validation/README.md) |
+| 脑电读数能稳定地代入简化模型吗？ | 在新增的 28 人中，主设定有 19 人读数为负。改用较短和较长延迟后分别为 0 人和 9 人。这个读数对延迟设置敏感。 | [结果](analysis/results.json) · [第二套算法](analysis/recheck_sensor.py) |
+| 两人节拍的差异能帮助辨别他们看到了谁的动作吗？ | 排除严重记录缺口后保留 19 对。合并两个视角，分类 AUC 增加 0.1119。这里测量的是动作和视觉反馈。 | [行为分析与复算](behavior/README.md) |
+| 现有资料能直接回答核心问题吗？ | 本次筛查的九项资料中，尚未核实有一项能同时满足全部条件。 | [逐项筛查](DATASETS.md) · [早期人体干预资料](../theory/evidence/README.md) |
 
-## 读者指南 / Reading guide
+## 两项数学结果各自说明什么
 
-|问题 / Question|可核查的材料 / Material|证据边界 / Scope|
-|---|---|---|
-|怎样形成意识，主体能否复制、分支、融合或更换载体？ / Emergence and persistence|[中文](THEORY.zh.md) · [English](THEORY.en.md)|十节完整论述。发育、身份与伦理主张有不同证据要求。 / Ten sections distinguish development, identity and ethics.|
-|两项任务至少要容许多大偏差？ / How much transfer error is unavoidable?|[PDF](ICET-transfer.pdf) · [HTML source](ICET-transfer.html) · [数学复核 / Proof checks](analysis/recheck_bounds.py)|条件定理和反例。构造概率不来自实验。 / Conditional results and synthetic examples.|
-|是否已有足够的公开人类资料？ / Are suitable public human data available?|[九项资料逐项核查 / Nine candidate sources](DATASETS.md)|在本次筛查范围未核实到同时满足四项条件的直接资料。不能据此断言这类数据不存在。 / None verified in this targeted screen.|
-|头皮读数能否直接套入简化模型？ / Is the simple scalp mapping stable?|[汇总 / Results](analysis/results.json) · [独立实现 / Second implementation](analysis/recheck_sensor.py)|28 人新增波形中，主设定有 19 人读数为负，短、长延迟为 0 和 9 人。有限记录的结果对设置敏感。 / The sign depends on lag. No direct test of unity.|
-|两人动作是否更容易辨别？ / Does conflict aid feedback classification?|[双人敲击行为 / Tapping](behavior/README.md)|排查覆盖缺口后保留 19 对，视觉合并视角 AUC 增量 +0.1119。未估计脑内因果作用。 / Behavioral ranking only, no EEG or subjective endpoint.|
-|怎样复算？ / How can I check this?|[检验说明 / Audit and commands](CHECKS.md) · [文件摘要 / Checksums](SHA256SUMS)|同一批源数据的独立算法复算。未获外部实验室重复或同行评审。 / Separate implementations on shared data. No external replication or peer review.|
+1. **容限怎样变化。** 在指定的双模块模型中，耦合增强使模块能够在更大的恒定输入差下保持协调。时序反例说明，只用平均分歧会遗漏重要变化。见[模型推导与反例](../theory/tolerance/ICET_分叉容限命题.md)。
+2. **跨任务预测能容许多大误差。** 在任务间条件匹配、各任务内报告规则稳定等假定下，可以给出报告预测误差的下界。论文中的构造概率用于说明数学性质。见[预印本](https://doi.org/10.5281/zenodo.25830829) · [双语 PDF](ICET-transfer.pdf) · [HTML 源文件](ICET-transfer.html) · [推导复核](analysis/recheck_bounds.py)。
 
-## 与原研究的关系 / Relation to earlier work
+<details>
+<summary>如何理解两个版本中的 U、p 和 Q</summary>
 
-[原计算研究 v2.5.2](https://doi.org/10.5281/zenodo.25649852) 第 6 节的 U 是报告概率。本稿以 U 表示潜在共同在场概率，p 表示可判定试次的肯定报告概率。新稿单列两者的联系条件，保留原研究的符号与检验历史。跨任务报告误差界要求稳定的任务内报告规则。它也适用于符合相同假设的其他理论，不构成全球唯一性证明。模型容限命题、统计交互项、跨任务迁移和跨物理载体迁移须分别检验。
+[计算研究 v2.5.2](https://doi.org/10.5281/zenodo.25649852) 第 6 节用 U 表示报告单一连贯体验的概率。后续理论稿区分潜在的共同体验概率 U 和可判定试次中的肯定报告率 p，两者之间的关系取决于报告误差和试次筛选。双模块的协调概率另记为 Q。原稿的检验沿用原定义。
 
-In [v2.5.2](https://doi.org/10.5281/zenodo.25649852) §6, U was a report probability. Here U refers to latent co-experience and p to affirmative reports among judgeable trials. The relationship requires additional assumptions. The bound applies to any account meeting the stable-report and matching assumptions. It confers no claim of exclusive priority. Tolerance, a regression interaction, transfer to other tasks and transfer to other substrates require separate tests.
+容限位移、统计交互项、跨任务迁移和跨物理载体迁移须分别检验。误差下界同样适用于满足假定的其他理论。
 
-[此前的模型、反例与五项预测结果 / Earlier evidence](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/tree/005f70c07201e22a41eab8eb325854fdf62c3e6a/theory)　·　[原始归档 / Archived release](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/tag/v2.5.2)
+</details>
+
+## 如何复核
+
+[复算命令与逐项检查](CHECKS.md) · [本目录文件校验值](SHA256SUMS) · [早期模型与证据](../theory/README.md) · [论文发布时的资料快照](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/tree/2adf3b55246abb191d5c7947dd8dfa4dd7d77aee/research)
+
+不同程序复算的是同一批资料。尚无独立实验室重复或外部同行评审。
+
+<details>
+<summary>English guide to the evidence and reproduction files</summary>
+
+The available human studies do not directly test the prediction that stronger effective internal coupling increases tolerance for divergent inputs while preserving co-experience.
+
+- [Five behavioral tasks](../theory/validation/README.md) showed no decrease in mean Brier error after adding the EEG proxy. In a [separate sensor analysis](analysis/results.json), 19 of 28 additional participants had a negative reading at the primary lag. The counts were 0 and 9 at the shorter and longer lags.
+- [Tapping behavior](behavior/README.md) improved classification of visual feedback by 0.1119 AUC in 19 pairs after a coverage check. [Nine candidate sources](DATASETS.md) were screened for direct evidence. None was confirmed to meet all criteria in this search.
+- [Model coordination](../theory/tolerance/ICET_分叉容限命题.md) and the [bound on report prediction error](https://doi.org/10.5281/zenodo.25830829) address different outcomes. The bound assumes matched conditions and stable reporting rules within tasks. The examples use constructed probabilities.
+- In [v2.5.2](https://doi.org/10.5281/zenodo.25649852) §6, U was a report probability. In this account U refers to latent co-experience, p to affirmative reports on judgeable trials and Q to model coordination. Tolerance, a regression interaction and generalization to new tasks and substrates require separate tests.
+- [Reproduction instructions](CHECKS.md) document calculations using separate implementations on shared data. There is no external laboratory replication or peer review.
+
+</details>
+
+<details>
+<summary>署名与使用许可 · Authorship and licensing</summary>
 
 理论由李晟提出。AI 参与整理、翻译、推导、编程和复核。资料均为二次分析，不含个人级数据。此目录手稿、图和原创汇总沿用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，本目录原创 Python 代码采用仓库 [MIT 许可条文](../LICENSE)。第三方数据和文献遵循各自条款。
 
 Sheng Li proposed ICET. AI assisted with editing, translation, derivations, programming and checks. This supplement contains secondary analyses and no participant-level records. Original text, graphics and summaries are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original Python code in this directory uses the [MIT terms](../LICENSE). Third-party works retain their own terms.
+
+</details>

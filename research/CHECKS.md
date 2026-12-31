@@ -8,6 +8,10 @@ Independent checks here mean separately implemented calculations and distinct ma
 
 ## 按文件核验 / Checks by file
 
+下列十节文稿审读记录对应[发布时的版本](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/tree/2adf3b55246abb191d5c7947dd8dfa4dd7d77aee/research)。当前中英文理论按形成、统一、延续和证据重排，原有公式与文献可在文末逐项展开。论文 PDF、程序和结果文件沿用发布时的版本。
+
+The ten-section review below refers to the linked publication snapshot. The reading edition groups the text by emergence, unity, persistence and evidence. Expand the end sections for the original equations and sources. The paper, code and result files are unchanged.
+
 - **THEORY.zh.md · THEORY.en.md**　两次通读比对十节主张、数学条件和来源。核对双模块模型的正态解、容限单调性及边界，保留旧稿的正交互检验，明列 U 的含义变化。核对完全对称分支的额外假定、Wu 的承载过程延续与主体数判断。 / Cross-read all ten sections, equations and references. Checked the Gaussian model, tolerance conditions, the earlier interaction test, the revised U, symmetric branching and the distinction between a carrying process and subject count.
 - **DATASETS.md**　第二轮回查九项资料的证据范围。已修正双眼竞争资料中等显著时可双按、混合报告区块的按键规则。第九项仅核到元数据。 / Rechecked evidence levels and key instructions, including dual responses at equal salience. Item nine remains metadata only.
 - **ICET-transfer.html · ICET-transfer.pdf**　对照源文、两套推导、人级汇总和引文，检查两种语言表格、11 页排版及链接。第 1–5 页中文，第 6–10 页英文，第 11 页共用来源。 / Compared source, equations, aggregates, references and translated tables. Inspected all eleven rendered pages. The last page is shared.

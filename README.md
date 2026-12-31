@@ -1,20 +1,45 @@
-# ICET 3.0 · Coupling identification under input conflict and closed-loop takeover
+# 信息因果涌现理论（ICET）
 
-## [完整中英文理论与检验资料 · Full theory and tests](research/README.md)
+**Information-Causal Emergence Theory** · 李晟（Sheng Li） · [ORCID](https://orcid.org/0009-0001-2110-3469)
 
-**[中文理论全文](research/THEORY.zh.md)　·　[Full theory in English](research/THEORY.en.md)　·　[中英文方法论文 PDF / Bilingual preprint](research/ICET-transfer.pdf)　·　[复核记录 / Checks](research/CHECKS.md)**
+**[阅读中文理论全文](research/THEORY.zh.md)**　·　**[Read the theory in English](research/THEORY.en.md)**　·　[研究与数据](research/README.md)
 
-2026-12-31 · 本次更新区分意识形成、体验统一与主体延续。新论文推导跨任务报告的误差下界，并检验一种对时间尺度敏感的头皮脑电读数。所核公开数据尚不能直接判定三变量核心假说。
+ICET 提出，发育中的大脑结构、内部持续的因果活动，以及个体与外界交换信息的经历，共同促成意识的形成。
 
-This update separates emergence, experiential unity and subject persistence. The companion preprint derives a cross-task error bound and checks a lag-sensitive scalp readout. The public data examined do not directly establish or refute the core hypothesis. The archived v2.5.2 release is unchanged.
+一个人既能听出声音慢了半拍，又能在同一次体验里听到声音、看到口型。**当外部信息彼此冲突，是什么让这些感受仍然属于同一个整体？**
 
-## ICET 理论与证据补充稿 · Theory and evidence supplement
+> 在内源噪声、输入时序和测量条件可比时，内部有效因果耦合越强，系统能够维持统一体验的外部信息分叉容限越高。
 
-**[完整学说与证据边界](theory/README.md)** · [分叉容限的推导与反例](theory/tolerance/ICET_分叉容限命题.md) · [人体干预资料](theory/evidence/README.md) · [脑电预测结果](theory/validation/README.md) · [相近研究对照](theory/comparison/README.md)
+ICET 进一步预测，内部有效因果耦合、外部信息分叉与内源噪声之间的定量关系在换任务、换物理载体后仍有预测力。现有模型验证了特定条件下的协调效果，人体数据还没有直接检验体验统一性的预测。
 
-2026-12-31 · [Theory and evidence](theory/README.md) covers development, experiential unity and subject continuity. The supplement includes a model-specific tolerance result, counterexamples and exploratory analyses of human data. The human datasets do not directly test co-experience. The archived v2.5.2 study below remains unchanged.
+记忆被复制、载体逐渐改变或两个成熟主体相连时，原来的我会怎样？见[理论正文第三节](research/THEORY.zh.md)。
 
-## 已归档的计算研究 · Track A v2.5.2
+## 两篇预印本分别研究什么
+
+| 论文 | 研究问题 | 阅读 |
+| --- | --- | --- |
+| 输入冲突下的双模块耦合辨识与闭环接管 · v2.5.2 | 从两个模块的行为能否辨别它们之间有无耦合？外部扰动后，闭环控制能否帮助恢复？ | [Zenodo](https://doi.org/10.5281/zenodo.25649852) · [English PDF](English/ICET_v2.5.2_English.pdf) |
+| 体验统一性的跨任务预测能容许多大误差？ · v1.0 | 如果两项任务共享预测关系，体验报告之间的差异会给预测误差设下怎样的下限？ | [Zenodo](https://doi.org/10.5281/zenodo.25830829) · [双语 PDF](research/ICET-transfer.pdf) |
+
+两篇论文分别归档。引用理论全文时，请注明所用的 GitHub 版本。引用论文时，请使用上表对应的 DOI。
+
+## 数据与复现
+
+- [研究结果与复算入口](research/README.md)　脑电、行为数据、模型检验及其局限。
+- [早期证据汇总](theory/README.md)　分叉容限、时序反例、五项脑电预测和两组人体干预资料。
+- [计算研究复现包](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/tag/v2.5.2)　v2.5.2 的程序、图表和结果。
+
+<details>
+<summary>English overview and publications</summary>
+
+ICET proposes that the developing brain’s structure, its ongoing causal activity and its history of interaction with the environment jointly give rise to consciousness. For an existing subject, it predicts that stronger internal corrective coupling allows more divergent external cues to be experienced together at comparable noise and timing. The available human analyses do not directly test this prediction.
+
+[Full theoretical account](research/THEORY.en.md) · [Evidence and data](research/README.md) · [Computational study](https://doi.org/10.5281/zenodo.25649852) · [Cross-task error bound](https://doi.org/10.5281/zenodo.25830829)
+
+</details>
+
+<details>
+<summary>计算研究 v2.5.2 的版本说明、结果和复现命令 · Computational study archive</summary>
 
 **输入冲突下的双模块耦合辨识与闭环接管**
 
@@ -22,17 +47,9 @@ This update separates emergence, experiential unity and subject persistence. The
 
 [English PDF](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/download/v2.5.2/ICET_v2.5.2_English.pdf) · [中文原稿 v2.5.1](ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.pdf) · [复现包 Full ZIP](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/download/v2.5.2/ICET_3.0_Track_A_v2.5.2.zip) · [发行说明 Release notes](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/tag/v2.5.2)
 
-[**引用本版 Cite v2.5.2**](https://doi.org/10.5281/zenodo.25649852) · [最新版本 Latest version](https://doi.org/10.5281/zenodo.25647142) · [English HTML source](English/ICET_v2.5.2_English.html)
+[**引用本版 Cite v2.5.2**](https://doi.org/10.5281/zenodo.25649852) · [本系列各版 Series DOI](https://doi.org/10.5281/zenodo.25647142) · [English HTML source](English/ICET_v2.5.2_English.html)
 
-## What does ICET predict?
-
-ICET proposes that internal effective causal coupling, external informational divergence and endogenous noise jointly predict a system’s capacity to sustain unified experience. The stronger claim is that a calibrated model should retain predictive power across tasks and physical substrates.
-
-This study tests coordination, coupling identification and feedback recovery in two software models. Section 6 proposes a human study of coherence reports. The study has not been preregistered or conducted. Experiential unity, the full three-way interaction and cross-substrate prediction remain open questions.
-
-**核心假说**　系统维持统一体验的能力，可以通过内部有效因果耦合、外部信息分叉和内源噪声之间的定量关系加以预测。该关系能否跨任务和物理载体保持预测力，仍待独立检验。本文提供计算模型结果和一项人类体验报告的检验方案。
-
-## Changes in v2.5.2
+### Changes in v2.5.2
 
 - Adds the English edition and four reproducible English figures. Simulation equations, seeds and numeric results are unchanged.
 - Clarifies the coupling conditions, the distinction between feedback and replay, and the competing observer example.
@@ -45,7 +62,7 @@ The Chinese source files are preserved for comparison. Their first-release DOI r
 
 **Licensing and assistance**　Code is licensed under MIT. The manuscript, figures and data are licensed under CC BY 4.0. See [LICENSE](LICENSE). Antigravity and OpenAI Codex assisted with analysis checks, code, testing, literature checks, translation and editing. Sheng Li is the sole author.
 
-## Summary of Main Computational Results (v2.5)
+### Summary of Main Computational Results (v2.5)
 
 1. **Experiment B1 (Delayed Adaptive Decision Model)**:
    - Exact 2 ms transverse stability boundary at the unforced origin: `B* ≈ 0.59651` (confirmed by discrete Euler spectral radius convergence: `0.596812 → 0.596661 → 0.596585`).
@@ -61,7 +78,7 @@ The Chinese source files are preserved for comparison. Their first-release DOI r
 3. **Pre-Registrable Human Prediction**:
    - `logit U = θ0 + θ1 d + θ2 b + θ3 (b × d) + γ^T Z` (`θ1 < 0`, `θ3 > 0`), awaiting independent human testing.
 
-## Reproduction
+### Reproduction
 
 Verified environment: `Python 3.14.4`, `numpy==2.5.5`, `scipy==1.18.1`, `matplotlib==3.11.2` (see `requirements.txt`).
 
@@ -76,7 +93,7 @@ All 6 generated outputs (`4 PNG + 2 JSON`) and their batch SHA-256 checksums are
 
 The English figure script uses the archived numeric arrays and writes to English/figures/. The four figures use DejaVu Sans, 300 dpi and 8.0 × 2.95 inch canvases. See the [English manifest](English/manifest.json). Library versions and fonts can change PNG bytes. Run **python verify_archive.py** on the original download before regenerating files.
 
-## Repository Layout
+### Repository Layout
 - `English/` — English v2.5.2 paper, HTML source, figures and checksums
 - `verify_archive.py` — Checks both file manifests
 - `ICET_v2.5_输入冲突下的双模块耦合辨识与闭环接管.pdf` — Original Chinese v2.5.1 preprint PDF (portable relative-path build)
@@ -88,3 +105,7 @@ The English figure script uses the archived numeric arrays and writes to English
 - `simulation/results/` — Summary JSON, per-trial detailed JSON, and SHA-256 manifest
 - `simulation/figures/` — 4 publication figures (300 DPI PNG)
 - `CITATION.cff`, `requirements.txt`, `LICENSE`
+
+</details>
+
+[许可协议 / License](LICENSE) · 李晟提出 ICET。AI 辅助整理、翻译、编程和复核。具体分工见各文档。
