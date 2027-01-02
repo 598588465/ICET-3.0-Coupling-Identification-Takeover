@@ -6,3 +6,4 @@ English/*.html text eol=lf
 theory/** text eol=lf
 research/** text eol=lf
 research/*.pdf binary
+research/drafts/**/*.pdf binary

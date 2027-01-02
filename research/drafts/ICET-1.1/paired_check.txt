@@ -1,0 +1,9 @@
+Matched 6-step input sequences / 同驱动序列 729
+g = 0.0  states [(1.0, 0.0), (0.6, 0.0)]
+g = 0.2  states [(1.0, 0.0), (0.4, 0.2)]
+umn     gain -0.000072  99% [-0.000283, +0.000133]
+drew    gain -0.000200  99% [-0.001406, +0.000832]
+rohe    gain -0.000318  99% [-0.001024, +0.000254]
+audio   gain -0.000184  99% [-0.000793, +0.000358]
+erp     gain -0.000230  99% [-0.000508, +0.000043]
+PASS. No inference about experience or identity. / 通过。不能判定体验或身份。

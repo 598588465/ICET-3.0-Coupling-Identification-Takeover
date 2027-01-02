@@ -2,18 +2,31 @@
 
 **Information-Causal Emergence Theory** · 李晟（Sheng Li） · [ORCID](https://orcid.org/0009-0001-2110-3469)
 
-**[中英合订本 · Bilingual PDF](research/ICET-Full-bilingual.pdf)**　·　[中文终稿 PDF](research/ICET-Full-zh.pdf)　·　[English PDF](research/ICET-Full-en.pdf)
+## 理论讨论稿 1.1 · Theory draft 1.1
+
+**[中英合订 PDF · 138 pages](research/drafts/ICET-1.1/ICET-Theory-1.1-draft-bilingual.pdf)**　·　[中文全文](research/drafts/ICET-1.1/THEORY.zh.md)　·　[English text](research/drafts/ICET-1.1/THEORY.en.md)
+
+本稿分为 69 组中英对页。第 51 组起为本轮增订，第 60–64 组讨论复制、独立体验与相同输入下的因果辨识。文中的思想实验与仿真示例仍需实证检验。
+
+The bilingual draft has 69 paired folios. The new material starts at folio 51. Folios 60–64 cover copying, independent experience and the identification of coupling under matched input. The thought experiments and simulations leave the empirical claims open.
+
+[修订日志 · Discussion](research/drafts/ICET-1.1/discussion.md)　·　[证据索引 · Evidence guide](research/drafts/ICET-1.1/evidence.md)　·　[复算与版本说明 · Reproduction](research/drafts/ICET-1.1/README.md)
+
+**理论预印本 1.0 · Archived theory**　[Zenodo DOI 10.5281/zenodo.25884023](https://doi.org/10.5281/zenodo.25884023)　·　100 页 / pages
+
+<details>
+<summary>早期 64 页版本与分语种 PDF · Earlier 64-page edition and separate PDFs</summary>
+
+[中英合订本 · Bilingual PDF](research/ICET-Full-bilingual.pdf)　·　[中文 PDF](research/ICET-Full-zh.pdf)　·　[English PDF](research/ICET-Full-en.pdf)
 
 [中文在线全文](research/THEORY.zh.md) · [Read in English](research/THEORY.en.md) · [研究与数据 / Evidence](research/README.md)
 
-中英合订本共 64 页，每页中文后附对应英文。点按页脚可切换语言。
-
-The 64-page bilingual edition pairs each Chinese page with its English counterpart. Select the other language in the footer to switch.
+</details>
 
 <details>
 <summary>English reading guide and publications</summary>
 
-## A guide to the theory
+## A guide to the earlier edition
 
 ICET proposes that the developing brain’s structure, its ongoing causal activity and its history of interacting with the environment jointly give rise to consciousness. For an existing subject, the theory predicts that stronger internal corrective coupling allows more divergent external cues to be experienced together at comparable noise and timing. The proposed relation should generalize across tasks and substrates. Current human analyses have yet to test this prediction directly.
 
@@ -27,7 +40,7 @@ ICET proposes that the developing brain’s structure, its ongoing causal activi
 | How many selves are there on Earth and the Moon? Can two mature subjects merge? | [Connection and branching](research/THEORY.en.md#6-connection-and-branching) |
 | Which results would warrant revising ICET? | [Evidence and tests](research/THEORY.en.md#7-evidence-and-tests) |
 
-The [computational preprint](https://doi.org/10.5281/zenodo.25649852) studies coupling identification and recovery from disturbances. The [methods preprint](https://doi.org/10.5281/zenodo.25830829) derives a lower bound on prediction errors for reports across tasks. Cite each using its own DOI. For the theoretical text itself, cite the GitHub revision used.
+The [computational preprint](https://doi.org/10.5281/zenodo.25649852) studies coupling identification and recovery from disturbances. The [methods preprint](https://doi.org/10.5281/zenodo.25830829) derives a lower bound on prediction errors for reports across tasks. Cite each using its own DOI. For the archived theory use [version 1.0](https://doi.org/10.5281/zenodo.25884023). For the 1.1 discussion draft, cite the specific GitHub revision.
 
 [Evidence and reproduction](research/README.md) · [Earlier analyses](theory/README.md) · [Computation archive](https://github.com/598588465/ICET-3.0-Coupling-Identification-Takeover/releases/tag/v2.5.2)
 
@@ -43,7 +56,7 @@ ICET 提出，发育中的大脑结构、内部持续的因果活动，以及个
 
 ICET 进一步预测，内部有效因果耦合、外部信息分叉与内源噪声之间的定量关系在换任务、换物理载体后仍有预测力。现有模型验证了特定条件下的协调效果，人体数据还没有直接检验体验统一性的预测。
 
-## 从一个问题读起
+## 从一个问题读起（早期版本章节）
 
 | 从哪里开始 | 理论正文 |
 | --- | --- |
@@ -62,7 +75,7 @@ ICET 进一步预测，内部有效因果耦合、外部信息分叉与内源噪
 | 输入冲突下的双模块耦合辨识与闭环接管 · v2.5.2 | 从两个模块的行为能否辨别它们之间有无耦合？外部扰动后，闭环控制能否帮助恢复？ | [Zenodo](https://doi.org/10.5281/zenodo.25649852) · [English PDF](English/ICET_v2.5.2_English.pdf) |
 | 体验统一性的跨任务预测能容许多大误差？ · v1.0 | 如果两项任务共享预测关系，体验报告之间的差异会给预测误差设下怎样的下限？ | [Zenodo](https://doi.org/10.5281/zenodo.25830829) · [双语 PDF](research/ICET-transfer.pdf) |
 
-两篇论文分别归档。引用理论全文时，请注明所用的 GitHub 版本。引用论文时，请使用上表对应的 DOI。
+引用两篇研究请使用上表各自的 DOI。引用独立理论预印本请使用 [1.0 版 DOI](https://doi.org/10.5281/zenodo.25884023)。引用 1.1 讨论稿请注明 GitHub 提交版本。
 
 ## 数据与复现
 

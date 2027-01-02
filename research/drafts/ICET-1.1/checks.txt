@@ -1,0 +1,20 @@
+PASS  138 pages and bookmarks / 69 对页，138 个书签
+PASS  Rendered all pages and checked extraction and folio labels / 全页渲染、提取和对页编号
+PASS  Internal link destinations 382, language switches, new index. HTTPS annotations 203 with scheme check only / 校验内链、双语切换、增订目录。外链仅验格式
+PASS  1.0 archived PDF hash unchanged / 原版未改动
+PASS  Original folio order and 19 added bilingual folios / 原有顺序与新增 19 对页
+PASS  Original emergence thesis, predictors, formula sources and measurement definitions match / 生成主张、预测、公式源与测量定义一致
+PASS  Four original equation images match / 四张原公式图一致
+PASS  discussion 27 entries in order / 条目连续
+PASS  evidence 16 entries in order / 条目连续
+PASS  en editable text 03–69 / 可编辑正文
+PASS  en 16 study references / 直接引文编号
+PASS  en conditional necessity / 保留条件必然性
+PASS  zh editable text 03–69 / 可编辑正文
+PASS  zh 16 study references / 直接引文编号
+PASS  zh conditional necessity / 保留条件必然性
+PASS  Published summary matches, 5 primary analyses and 4 supplementary rows / 已有汇总一致
+PASS  Exact simulation 729 matched histories, pulses in both directions, 5 aggregate gains / 数值例和既有汇总复核
+PASS  English text height guard, ZH and EN guards in renderer / 正文版心边界
+PASS  Markdown privacy screen / 正文未发现本地账户路径、通讯邮箱和门牌标识
+Scope   No new human data, no external peer review or platform publication. / 无新增人体结果、外部同行评议或再次发表。
